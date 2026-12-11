@@ -36,30 +36,42 @@ create index contact_phone_idx on contact(phone_norm);
 -- ============================================================
 -- 2. FUENTES CRUDAS · tal como llegan, sin limpiar ni apuntar a contact
 -- ============================================================
+-- Cada tabla de origen tiene una clave interna (src_row_id) porque el ID de origen
+-- puede venir REPETIDO (filas duplicadas exactas) y las fuentes no se limpian.
+-- Todo se guarda como texto crudo, tal como llegó; se parsea al normalizar.
 create table source_bookings (          -- web de reservas de pista
-  booking_id   text primary key,
-  player_name  text,
-  email        text,
-  phone        text,
-  court        text,
-  booked_at    text,                      -- texto crudo (formato yyyy-mm-dd)
-  price_eur    text
+  src_row_id       bigserial primary key,
+  booking_id       text,
+  player_name      text,
+  email            text,
+  phone            text,
+  city             text,
+  court            text,
+  booked_at        text,                  -- crudo, formato yyyy-mm-dd hh:mm
+  price_eur        text,
+  marketing_optin  text                   -- 'yes' | 'no' | '' (no preguntado)
 );
 
 create table source_shop (               -- tienda / cafetería del club (sin nombre ni teléfono)
-  ticket_id       text primary key,
+  src_row_id      bigserial primary key,
+  ticket_id       text,
   customer_email  text,
-  sold_at         text,                   -- texto crudo (formato dd/mm/yyyy)
+  sold_at         text,                   -- crudo, formato dd/mm/yyyy
   product         text,
   amount_eur      text
 );
 
 create table source_classes (            -- inscripciones a clases (SIN email)
-  signup_id      text primary key,
-  full_name      text,
-  mobile         text,
-  level          text,
-  signed_up_on   text
+  src_row_id       bigserial primary key,
+  signup_id        text,
+  full_name        text,
+  mobile           text,
+  city             text,
+  level            text,
+  plan             text,                  -- 'prueba' (gratis) | 'mensual' | 'trimestral'
+  signed_up_on     text,                  -- crudo, formato yyyy-mm-dd
+  amount_eur       text,
+  marketing_optin  text
 );
 
 -- ============================================================
@@ -70,7 +82,7 @@ create table contact_source_link (
   link_id        bigserial primary key,
   contact_id     bigint not null references contact(contact_id),
   source_name    text not null check (source_name in ('bookings','shop','classes')),
-  source_row_id  text not null,
+  source_row_id  text not null,           -- = src_row_id de la tabla de origen
   match_method   text not null,           -- p.ej. 'pass1_email', 'pass2_phone', 'pass3_phone_flag', 'pass5_unique'
   match_score    numeric,
   unique (source_name, source_row_id)

@@ -13,6 +13,12 @@ Decisión: NO modelamos hogar ni empresa. Los menores/familias que reservan con 
 | `source_shop` | un ticket de la tienda/cafetería | `ticket_id` | customer_email, sold_at, product, amount_eur (sin nombre ni teléfono) |
 | `source_classes` | una inscripción a clase/academia | `signup_id` | full_name, mobile, level, signed_up_on (**sin email**) |
 
+### Campos añadidos a las fuentes (adaptación al club de tenis)
+- `city` en reservas y clases: sin ciudad no se puede aplicar el pase 4 (nombre + ciudad).
+- `marketing_optin` en reservas y clases: son los dos formularios que preguntan por el consentimiento. La tienda no lo recoge, así que quien solo aparece en tienda no tiene consentimiento.
+- `plan` e importe en clases: una clase de prueba gratuita convierte a la persona en *prospecto*; un plan de pago, en *cliente*.
+- `src_row_id` (clave interna) en cada tabla de origen: las filas duplicadas exactas repiten el ID de origen, y las fuentes no se limpian ni se deduplican en origen.
+
 ## 3. Tablas
 - `contact` — una fila por persona. PK `contact_id` (la mintea el CRM). `email_norm`, `phone_norm` son atributos de búsqueda, nunca PK. Incluye `lifecycle_stage`, consentimiento (`consent_marketing`, `consent_source`, `consent_date`) y `merged_into` (rastro del ID "muerto").
 - `contact_source_link` — qué fila de origen se convirtió en qué persona, con `match_method` y `match_score`.

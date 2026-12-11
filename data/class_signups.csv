@@ -1,0 +1,121 @@
+signup_id,full_name,mobile,city,level,plan,signed_up_on,amount_eur,marketing_optin
+S-00001,Sara Lozano,641 218 956,Alcobendas,iniciación,mensual,2025-07-24,55.00,no
+S-00002,diego ortega,(+34) 602 824 848,Las Rozas,iniciación,prueba,2025-08-02,0.00,yes
+S-00003,RAFAEL MOLINA,627613619,Madrid,intermedio,mensual,2025-09-13,55.00,
+S-00004,CARLOS SERRANO,702394149,Madrid,avanzado,trimestral,2025-09-13,150.00,
+S-00005,Laura Garrido,693 978 846,Pozuelo de Alarcón,iniciación,mensual,2025-09-14,55.00,
+S-00006,Inés Díaz,684 631 713,Alcobendas,iniciación,trimestral,2025-09-23,150.00,no
+S-00007,DANIEL ORTEGA,696 189 086,Alcobendas,iniciación,trimestral,2025-09-24,150.00,yes
+S-00008,Ana Cano,786114602,Madrid,iniciación,prueba,2025-09-27,0.00,yes
+S-00009,MANUEL GUTIÉRREZ,613927800,Madrid,intermedio,prueba,2025-09-28,0.00,yes
+S-00010,Paula Ramírez,658331619,Madrid,iniciación,prueba,2025-10-03,0.00,yes
+S-00011,Víctor González ,668 773 829,Pozuelo de Alarcón,avanzado,prueba,2025-10-16,0.00,yes
+S-00012,Patricia Torres,655-54-31-04,Alcobendas,avanzado,trimestral,2025-10-19,150.00,
+S-00013,Carmen Sanz,659 665 751,Alcobendas,avanzado,trimestral,2025-10-24,150.00,no
+S-00014,alba iglesias,642 080 859,Madrid,intermedio,trimestral,2025-11-16,150.00,yes
+S-00015,Javier Vázquez,612 553 088,Alcobendas,iniciación,prueba,2025-11-17,0.00,yes
+S-00016,MANUEL RUIZ,670 277 358,Las Rozas,avanzado,mensual,2025-11-19,55.00,yes
+S-00017,PATRICIA RAMÍREZ,653 485 460,Madrid,avanzado,trimestral,2025-11-29,150.00,
+S-00018,IGNACIO ALONSO,+34 672876462,Pozuelo de Alarcón,iniciación,mensual,2025-11-30,55.00,yes
+S-00019,raquel alonso,658 010 409,Madrid,avanzado,trimestral,2025-11-30,150.00,yes
+S-00020,Hugo  Castro,720-54-13-49,Majadahonda,intermedio,mensual,2025-12-01,55.00,no
+S-00021,lorena álvarez ,660 545 605,Majadahonda,intermedio,mensual,2025-12-04,55.00,
+S-00022,Mónica  Ortega,678 636 521,Boadilla del Monte,iniciación,mensual,2025-12-08,55.00,
+S-00023,Raquel Morales,612 183 862,Madrid,iniciación,prueba,2025-12-08,0.00,yes
+S-00024,Mónica Ortega,+34678636521,Boadilla del Monte,iniciación,mensual,2025-12-09,55.00,
+S-00025,JAVIER  VÁZQUEZ,612553088,Alcobendas,iniciación,trimestral,2025-12-14,150.00,yes
+S-00026,Hugo Castro,720 541 349,Majadahonda,intermedio,trimestral,2025-12-17,150.00,no
+S-00027,Alba  Ortiz,+34 683897592,Las Rozas,intermedio,mensual,2025-12-29,55.00,yes
+S-00028,Alberto Moreno,655754412,Madrid,avanzado,trimestral,2025-12-31,150.00,
+S-00029,Alba Castillo,722-58-85-52,Las Rozas,intermedio,prueba,2026-01-12,0.00,
+S-00030,Rubén Gutiérrez,634774816,Majadahonda,iniciación,mensual,2026-01-12,55.00,
+S-00031,RAQUEL GARRIDO,(+34) 668 758 621,Las Rozas,avanzado,mensual,2026-01-16,55.00,
+S-00032,Hugo Domínguez,(+34) 649 739 366,Madrid,iniciación,trimestral,2026-01-22,150.00,
+S-00033,Ivan Vazquez,664667919,Las Rozas,intermedio,trimestral,2026-01-24,150.00,
+S-00034,Pilar Sánchez,620-45-60-08,Majadahonda,avanzado,mensual,2026-02-08,55.00,yes
+S-00035,Mónica Vázquez,+34 770213691,Pozuelo de Alarcón,iniciación,trimestral,2026-02-16,150.00,yes
+S-00036,Patricia Medina,+34 775831199,Alcobendas,iniciación,mensual,2026-02-20,55.00,yes
+S-00037,Patricia Ruiz,+34620613561,Madrid,avanzado,mensual,2026-02-24,55.00,yes
+S-00038,Alba Castillo,722 588 552,Las Rozas,intermedio,trimestral,2026-02-25,150.00,yes
+S-00039,EVA MEDINA,798 653 882,Madrid,intermedio,mensual,2026-03-07,55.00,no
+S-00040,David Martin,+34789809701,Pozuelo de Alarcón,avanzado,trimestral,2026-03-09,150.00,no
+S-00041,David Navarro,602-50-25-06,Pozuelo de Alarcón,iniciación,prueba,2026-03-11,0.00,yes
+S-00042,irene  ruiz,(+34) 649 749 305,Alcobendas,avanzado,trimestral,2026-03-13,150.00,
+S-00043,RAFAEL CANO,727411833,Pozuelo de Alarcón,intermedio,trimestral,2026-03-17,150.00,yes
+S-00043,RAFAEL CANO,727411833,Pozuelo de Alarcón,intermedio,trimestral,2026-03-17,150.00,yes
+S-00044,Natalia Álvarez,+34694163129,Pozuelo de Alarcón,avanzado,mensual,2026-04-10,55.00,yes
+S-00045,JAVIER MORENO,604 338 853,Las Rozas,intermedio,mensual,2026-04-11,55.00,
+S-00046,Nuria Medina,+34616207739,Madrid,avanzado,trimestral,2026-04-12,150.00,yes
+S-00047,Lucía Santos,(+34) 607 775 340,Boadilla del Monte,avanzado,trimestral,2026-04-17,150.00,yes
+S-00048,María Guerrero,635066081,Madrid,avanzado,mensual,2026-04-21,55.00,no
+S-00049,noelia ortega,673695029,Madrid,intermedio,mensual,2026-04-24,55.00,
+S-00050,Beatriz González,675741155,Majadahonda,iniciación,trimestral,2026-04-28,150.00,no
+S-00050,Beatriz González,675741155,Majadahonda,iniciación,trimestral,2026-04-28,150.00,no
+S-00051,SERGIO CORTÉS,659-53-50-05,Madrid,intermedio,trimestral,2026-04-29,150.00,yes
+S-00052,Víctor Ortega,(+34) 673 758 840,Pozuelo de Alarcón,avanzado,prueba,2026-04-30,0.00,no
+S-00053,Alberto  Garcia,658 367 563,Pozuelo de Alarcón,iniciación,trimestral,2026-05-04,150.00,yes
+S-00054,David Navarro,602-50-25-06,Pozuelo de Alarcón,iniciación,trimestral,2026-05-05,150.00,yes
+S-00054,David Navarro,602-50-25-06,Pozuelo de Alarcón,iniciación,trimestral,2026-05-05,150.00,yes
+S-00055,IVÁN RAMOS,634184866,Boadilla del Monte,avanzado,trimestral,2026-05-06,150.00,yes
+S-00056,Clara Ruiz,687551065,Majadahonda,avanzado,mensual,2026-05-15,55.00,
+S-00057,Lucia Dominguez,667 187 043,Las Rozas,avanzado,prueba,2026-05-19,0.00,yes
+S-00058,Andrés Molina,600 251 542,Boadilla del Monte,iniciación,prueba,2026-06-02,0.00,
+S-00059,Carlos Garrido,602288568,Alcobendas,iniciación,mensual,2026-06-04,55.00,
+S-00060,Ignacio Alonso,+34 672876462,Pozuelo de Alarcón,iniciación,mensual,2026-06-07,55.00,
+S-00061,Andrés Molina ,600 251 542,Boadilla del Monte,iniciación,trimestral,2026-06-11,150.00,yes
+S-00062,SARA GONZÁLEZ,648 085 476,Las Rozas,intermedio,mensual,2026-06-12,55.00,no
+S-00063,Patricia Gil,794600411,Alcobendas,iniciación,prueba,2026-06-20,0.00,yes
+S-00064,Álvaro Lozano,766 230 394,Alcobendas,iniciación,prueba,2026-06-23,0.00,
+S-00065,Víctor Gómez,760 733 441,Alcobendas,intermedio,prueba,2026-06-28,0.00,
+S-00066,Raúl Romero,659274652,Alcobendas,iniciación,mensual,2026-06-30,55.00,yes
+S-00067,Pablo Delgado,(+34) 646 779 590,Madrid,avanzado,mensual,2026-07-01,55.00,
+S-00068,Tomás Ruiz ,766959238,Las Rozas,iniciación,mensual,2026-07-09,55.00,yes
+S-00069,Laura Molina,792425656,Pozuelo de Alarcón,avanzado,trimestral,2026-07-10,150.00,no
+S-00070,Manuel Delgado,668-21-51-80,Madrid,avanzado,mensual,2026-07-16,55.00,yes
+S-00071,Manuel Delgado,668 215 180,Madrid,avanzado,trimestral,2026-07-17,150.00,yes
+S-00072,alberto garcía,658367563,Pozuelo de Alarcón,iniciación,trimestral,2026-07-19,150.00,no
+S-00073,Javier Serrano,645 087 224,Alcobendas,avanzado,prueba,2026-07-19,0.00,
+S-00074,eva jiménez,660 623 746,Pozuelo de Alarcón,avanzado,trimestral,2026-08-06,150.00,
+S-00075,David Cortés,607 737 174,Madrid,intermedio,mensual,2026-08-10,55.00,yes
+S-00076,Lorena Alvarez,(+34) 660 545 605,Majadahonda,intermedio,mensual,2026-08-10,55.00,
+S-00077,Alberto Medina,(+34) 665 742 323,Madrid,intermedio,trimestral,2026-08-14,150.00,yes
+S-00078,Patricia Guerrero,613-33-31-87,Pozuelo de Alarcón,avanzado,prueba,2026-08-19,0.00,yes
+S-00079,Alberto  García,658 367 563,Pozuelo de Alarcón,iniciación,mensual,2026-08-23,55.00,no
+S-00080,Pablo Prieto,+34605509905,Madrid,avanzado,mensual,2026-08-26,55.00,yes
+S-00081,patricia gil,+34794600411,Alcobendas,iniciación,trimestral,2026-08-29,150.00,yes
+S-00082,Beatriz Ruiz,689-61-45-18,Pozuelo de Alarcón,intermedio,trimestral,2026-09-04,150.00,yes
+S-00083,Marcos Martín,606 801 650,Boadilla del Monte,avanzado,prueba,2026-09-06,0.00,yes
+S-00084,Elena Gutierrez ,645635246,Pozuelo de Alarcón,avanzado,trimestral,2026-09-10,150.00,
+S-00085,Elena Sánchez,+34 776454665,Pozuelo de Alarcón,iniciación,prueba,2026-09-11,0.00,yes
+S-00086,Inés Molina,620300041,Las Rozas,avanzado,prueba,2026-09-15,0.00,
+S-00087,IVÁN RAMOS,(+34) 634 184 866,Boadilla del Monte,avanzado,mensual,2026-09-17,55.00,yes
+S-00088,Hector Garcia,625397474,Las Rozas,intermedio,trimestral,2026-09-17,150.00,
+S-00089,Beatriz Sánchez,+34 646531183,Majadahonda,iniciación,prueba,2026-09-20,0.00,
+S-00090,DIEGO LÓPEZ,645847967,Madrid,iniciación,mensual,2026-09-25,55.00,yes
+S-00091,Silvia Morales,644 778 069,Pozuelo de Alarcón,intermedio,trimestral,2026-10-01,150.00,yes
+S-00092,Elena Hernandez,601-96-05-45,Madrid,avanzado,prueba,2026-10-01,0.00,yes
+S-00093,Inés Rubio ,689 554 466,Boadilla del Monte,avanzado,mensual,2026-10-02,55.00,
+S-00094,Hugo Guerrero,+34666041842,Madrid,intermedio,mensual,2026-10-02,55.00,no
+S-00095,RAFAEL CANO,727411833,Pozuelo de Alarcón,intermedio,mensual,2026-10-04,55.00,yes
+S-00096,GUILLERMO SERRANO,716-30-06-54,Madrid,iniciación,trimestral,2026-10-05,150.00,yes
+S-00097,Marcos Medina,(+34) 778 494 604,Boadilla del Monte,avanzado,mensual,2026-10-06,55.00,no
+S-00098,Manuel Gutiérrez,613-92-78-00,Madrid,intermedio,mensual,2026-10-08,55.00,yes
+S-00099,GUILLERMO SERRANO,(+34) 716 300 654,Madrid,iniciación,mensual,2026-10-10,55.00,yes
+S-00100,Julia Ramos,633 983 039,Las Rozas,avanzado,trimestral,2026-10-10,150.00,
+S-00101,Alberto Moreno,655 754 412,Madrid,avanzado,mensual,2026-10-13,55.00,
+S-00102,Tomás Pérez,621 082 676,Madrid,iniciación,prueba,2026-10-13,0.00,yes
+S-00103,Beatriz Ruiz,689 614 518,Pozuelo de Alarcón,intermedio,trimestral,2026-10-17,150.00,
+S-00104,Lorena Morales,(+34) 686 890 547,Pozuelo de Alarcón,intermedio,trimestral,2026-10-18,150.00,yes
+S-00105,Hugo Guerrero,666041842,Madrid,intermedio,mensual,2026-10-19,55.00,no
+S-00106,Marcos Martín,606801650,Boadilla del Monte,avanzado,mensual,2026-10-20,55.00,
+S-00107,manuel garcía,617027598,Madrid,iniciación,trimestral,2026-10-24,150.00,yes
+S-00108,Cristina Ortega,+34 650151803,Pozuelo de Alarcón,avanzado,mensual,2026-10-24,55.00,
+S-00109,Enrique Martínez,684-63-74-48,Pozuelo de Alarcón,avanzado,trimestral,2026-10-26,150.00,yes
+S-00110,David Iglesias,629474726,Las Rozas,avanzado,trimestral,2026-10-27,150.00,no
+S-00111,VÍCTOR LOZANO,(+34) 732 125 271,Boadilla del Monte,intermedio,mensual,2026-10-27,55.00,no
+S-00112,elena sánchez,776 454 665,Pozuelo de Alarcón,iniciación,mensual,2026-10-28,55.00,yes
+S-00113,Sara Fernández,615 734 043,Boadilla del Monte,avanzado,mensual,2026-11-01,55.00,
+S-00114,Enrique Sanz,680-35-43-78,Madrid,intermedio,prueba,2026-11-03,0.00,yes
+S-00115,Enrique  Martínez,684 637 448,Pozuelo de Alarcón,avanzado,trimestral,2026-11-22,150.00,yes
+S-00116,Alberto Suárez ,798250095,Madrid,avanzado,prueba,2026-11-28,0.00,yes
+S-00117,Julia Martín,633 759 978,Pozuelo de Alarcón,iniciación,trimestral,2026-11-30,150.00,

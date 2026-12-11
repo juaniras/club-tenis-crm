@@ -1,0 +1,401 @@
+booking_id,player_name,email,phone,city,court,booked_at,price_eur,marketing_optin
+B-00001,Marta Romero,marta.romero@example.com,+34605563978,Majadahonda,Pista 3,2025-08-02 17:00,16.00,
+B-00002,Marta Romero,marta.romero45@example.net ,605 563 978,Majadahonda,Pista 3,2025-08-09 17:00,16.00,no
+B-00003,Marcos Garrido,marcos.garrido@example.net,686 418 258,Las Rozas,Pista 3,2025-08-19 09:00,12.00,yes
+B-00004,Noelia Méndez,noeliamendez53@example.org,795-39-05-61,Las Rozas,Pista 6,2025-08-21 20:00,26.00,yes
+B-00005,Noelia Méndez,noeliamendez53@example.org,795 390 561,Las Rozas,Pista 5,2025-08-24 20:00,28.00,yes
+B-00006,Hugo  Medina,hugo.medina@example.com,664-88-34-95,Madrid,Pista 6,2025-08-26 10:00,22.00,
+B-00007,noelia méndez,noeliamendez53@example.org,795 390 561,Las Rozas,Pista 4,2025-08-27 08:00,12.00,yes
+B-00008,Alvaro Diaz,,(+34) 665 942 605,Las Rozas,Pista 3,2025-08-29 15:00,14.00,yes
+B-00009,Natalia Moreno,natalia.moreno@example.com,658 433 118,Boadilla del Monte,Pista 1,2025-09-02 08:00,14.00,
+B-00010,Julia Guerrero,,695 765 235,Pozuelo de Alarcón,Pista 1,2025-09-02 18:00,20.00,
+B-00011,Daniel Ortega,danielortega69@example.net,696189086,Alcobendas,Pista 1,2025-09-06 11:00,18.00,yes
+B-00012,Marta Romero,marta.romero45@example.net,+34 605563978,Majadahonda,Pista 2,2025-09-06 21:00,22.00,no
+B-00013,Natalia Moreno,natalia.moreno@example.com,+34 658433118,Boadilla del Monte,Pista 3,2025-09-08 08:00,12.00,
+B-00014,Natalia  Moreno,natalia.moreno@example.com,658-43-31-18,Boadilla del Monte,Pista 1,2025-09-08 08:00,14.00,
+B-00015,Marta Blanco,mblanco@example.org,643526948,Las Rozas,Pista 5,2025-09-11 11:00,22.00,yes
+B-00016,Rafael Molina,rmolina@example.com,+34627613619,Madrid,Pista 1,2025-09-13 10:00,18.00,
+B-00017,Marta Blanco,mblanco@example.org,643526948,Las Rozas,Pista 1,2025-09-17 15:00,16.00,yes
+B-00018,Álvaro  Díaz,adiaz+club@example.net,665-94-26-05,Las Rozas,Pista 3,2025-09-19 19:00,18.00,yes
+B-00018,Álvaro  Díaz,adiaz+club@example.net,665-94-26-05,Las Rozas,Pista 3,2025-09-19 19:00,18.00,yes
+B-00019,Rafael Molina,,(+34) 627 613 619,Madrid,Pista 6,2025-09-20 10:00,24.00,
+B-00020,Julia Guerrero,juliaguerrero69@example.com,695-76-52-35,Pozuelo de Alarcón,Pista 2,2025-09-22 19:00,20.00,
+B-00021,Javier Vázquez ,javier.vazquez@example.com,612553088,Alcobendas,Pista 4,2025-10-04 08:00,14.00,yes
+B-00022,Elena Rodríguez,elena_rodriguez@example.org,617018180,Alcobendas,Pista 3,2025-10-07 19:00,18.00,yes
+B-00023,Rafael Santos,rafael.santos@example.com,795432304,Madrid,Pista 4,2025-10-09 14:00,14.00,yes
+B-00024,Inés Serrano,lauraserrano64@example.com,687531201,Boadilla del Monte,Pista 2,2025-10-10 13:00,16.00,
+B-00025,Rafael Santos,rafael.santos@example.com,795432304,Madrid,Pista 4,2025-10-13 19:00,18.00,yes
+B-00026,Natalia Gutiérrez,nataliagutierrez40@example.com,763 047 096,Pozuelo de Alarcón,Pista 1,2025-10-17 18:00,20.00,
+B-00027,inés torres,ines.torres45@example.com,+34 612877129,Madrid,Pista 1,2025-10-17 19:00,20.00,
+B-00028,Natalia Gutiérrez,nataliagutierrez40@example.com,763 047 096,Pozuelo de Alarcón,Pista 2,2025-10-17 21:00,20.00,no
+B-00029,LORENA DELGADO,lOreNA.delgadO@EXaMPlE.com,607 264 715,Madrid,Pista 4,2025-10-18 21:00,20.00,
+B-00030,PATRICIA TORRES,ptorres@example.net,655 543 104,Alcobendas,Pista 5,2025-10-18 21:00,28.00,yes
+B-00031,Lorena  Morales,loreNa.morALES@ExaMpLE.net,686 890 547,Pozuelo de Alarcón,Pista 1,2025-10-21 18:00,20.00,yes
+B-00032,Alberto García,,(+34) 658 367 563,Pozuelo de Alarcón,Pista 1,2025-10-22 19:00,20.00,yes
+B-00033,MARTA BLANCO, mblanco@example.org,643526948,Las Rozas,Pista 5,2025-10-26 08:00,22.00,yes
+B-00034,Rocio Moreno,rocio.moreno97@example.net,682 636 102,Pozuelo de Alarcón,Pista 3,2025-10-27 19:00,18.00,yes
+B-00035,Ignacio Alonso,ignacio.alonso@example.net,(+34) 672 876 462,Pozuelo de Alarcón,Pista 2,2025-10-30 20:00,20.00,yes
+B-00036,Daniel Ortega,,696189086,Alcobendas,Pista 4,2025-11-01 20:00,20.00,yes
+B-00037,Ignacio Alonso,ignacio.alonso@example.net,672 876 462,Pozuelo de Alarcón,Pista 1,2025-11-02 20:00,22.00,
+B-00038,Carlos Ortega,carlos_ortega@example.net,620786626,Majadahonda,Pista 3,2025-11-04 18:00,18.00,yes
+B-00039,Elena Rodríguez,elena_rodriguez@example.org,617 018 180,Alcobendas,Pista 5,2025-11-04 19:00,26.00,
+B-00040,RAFAEL SANTOS,rafael.santos@example.com,795 432 304,Madrid,Pista 6,2025-11-06 13:00,22.00,yes
+B-00041,795 432 304,rafael.santos@example.com,795432304,Madrid,Pista 5,2025-11-06 19:00,26.00,no
+B-00042,Rafael Santos,rafael.santos@example.com,795432304,Madrid,Pista 4,2025-11-06 19:00,18.00,no
+B-00043,Inés Castro, icastro@example.org,(+34) 647 672 859,Majadahonda,Pista 1,2025-11-07 19:00,20.00,yes
+B-00044,Sara Fernández,sara_fernandez@example.org,615734043,Boadilla del Monte,Pista 6,2025-11-07 21:00,26.00,
+B-00045,álvaro  vázquez,alVArO_vazquEz@eXamPle.cOM,+34710124863,Pozuelo de Alarcón,Pista 3,2025-11-10 20:00,18.00,
+B-00046,Rafael Santos,rafael.santos@example.com,795432304,Madrid,Pista 2,2025-11-11 19:00,20.00,no
+B-00047,ADRIÁN RUBIO,adrian.rubio24@example.net,635 995 142,Pozuelo de Alarcón,Pista 1,2025-11-16 13:00,18.00,
+B-00048,Álvaro Vázquez,AlvAro_vAZquEz@ExampLe.com,710 124 863,Pozuelo de Alarcón,Pista 5,2025-11-17 20:00,26.00,
+B-00049,SARA  RUIZ ,sara_ruiz@example.com,667 782 413,Las Rozas,Pista 4,2025-11-19 18:00,18.00,yes
+B-00050,adrián rubio,adrian.rubio24@example.net,635 995 142,Pozuelo de Alarcón,Pista 2,2025-11-20 10:00,16.00,
+B-00051,Cristina Díaz,cristina.diaz@example.com,+34632557059,Majadahonda,Pista 5,2025-11-27 21:00,26.00,yes
+B-00052,Guillermo González,guillermo_gonzalez@example.com ,696 859 699,Pozuelo de Alarcón,Pista 6,2025-11-28 09:00,20.00,yes
+B-00052,Guillermo González,guillermo_gonzalez@example.com ,696 859 699,Pozuelo de Alarcón,Pista 6,2025-11-28 09:00,20.00,yes
+B-00053,guillermo gonzález ,guillermo_gonzalez@example.com,+34696859699,Pozuelo de Alarcón,Pista 6,2025-11-28 09:00,20.00,yes
+B-00054,Guillermo González ,guillermo_gonzalez@example.com,696 859 699,Pozuelo de Alarcón,Pista 5,2025-11-28 09:00,20.00,yes
+B-00055,IRENE GIL,irenegil51@example.org,643-93-68-14,Pozuelo de Alarcón,Pista 3,2025-11-28 18:00,18.00,no
+B-00056,ENRIQUE FERNÁNDEZ,eFERnandEz@eXaMPLe.COm,695 504 395,Pozuelo de Alarcón,Pista 6,2025-11-29 21:00,28.00,yes
+B-00057,Inés Díaz,inesdiaz22@example.com,622 294 751,Alcobendas,Pista 1,2025-11-30 10:00,18.00,
+B-00058,Javier Ortega,javier_ortega@example.org,671544548,Alcobendas,Pista 3,2025-12-01 10:00,14.00,
+B-00059,Sara  Ruiz,sara_ruiz@example.com,667782413,Las Rozas,Pista 5,2025-12-02 09:00,20.00,yes
+B-00060,Alberto Moreno,alberto.moreno7@example.org,655 754 412,Madrid,Pista 6,2025-12-02 21:00,26.00,
+B-00061,Alberto García,aLBERto.GarciA73@EXamplE.Org,658367563,Pozuelo de Alarcón,Pista 1,2025-12-03 11:00,16.00,yes
+B-00062,silvia ramos,sramos@example.net ,+34 693790825,Pozuelo de Alarcón,Pista 2,2025-12-04 10:00,16.00,yes
+B-00063,Carlos  Ortega,carlos_ortega@example.net,(+34) 620 786 626,Majadahonda,Pista 4,2025-12-05 15:00,14.00,yes
+B-00064,tomás domínguez,tdominguez+pistas@example.net,696 772 490,Alcobendas,Pista 5,2025-12-07 20:00,28.00,yes
+B-00065,BEATRIZ NAVARRO,beatriz.navarro88@example.net,672000866,Pozuelo de Alarcón,Pista 6,2025-12-09 13:00,22.00,yes
+B-00066,raquel alonso,,658 010 409,Madrid,Pista 2,2025-12-11 21:00,20.00,yes
+B-00067,Enrique Fernández,efernandez@example.com,(+34) 695 504 395,Pozuelo de Alarcón,Pista 1,2025-12-11 21:00,20.00,yes
+B-00068,Raquel Alonso,raquelalonso72@example.com,658010409,Madrid,Pista 5,2025-12-12 21:00,26.00,yes
+B-00069,Tomás Domínguez,tdominguez@example.net,+34696772490,Alcobendas,Pista 5,2025-12-14 20:00,28.00,yes
+B-00070,Sara Ortega,sara.ortega@example.net,604 609 086,Pozuelo de Alarcón,Pista 5,2025-12-18 09:00,20.00,
+B-00071,Sara Ruiz,sAra_rUIz@ExaMpLe.com,667782413,Las Rozas,Pista 6,2025-12-20 09:00,22.00,
+B-00072,Tomás Ortiz,tortiz@example.org,+34634961176,Pozuelo de Alarcón,Pista 6,2025-12-20 18:00,28.00,no
+B-00073,Álvaro Vázquez,alvaro_vazquez@example.com,710 124 863,Pozuelo de Alarcón,Pista 3,2025-12-22 20:00,18.00,no
+B-00074,Álvaro Vázquez,alvaro_vazquez@example.com,710 124 863,Pozuelo de Alarcón,Pista 4,2025-12-22 20:00,18.00,no
+B-00075,Lucía Santos,lucIA.Santos@exAmPlE.Com,607 775 340,Boadilla del Monte,Pista 4,2025-12-23 08:00,12.00,
+B-00076,Sara Ruiz,sara_ruiz@example.com,+34667782413,Las Rozas,Pista 5,2025-12-23 15:00,22.00,
+B-00076,Sara Ruiz,sara_ruiz@example.com,+34667782413,Las Rozas,Pista 5,2025-12-23 15:00,22.00,
+B-00077,620 786 626,carlos_ortega@example.net,620-78-66-26,Majadahonda,Pista 3,2025-12-23 18:00,18.00,no
+B-00078,Alba Castillo,alBa.cAstillO@exAMplE.NeT,722588552,Las Rozas,Pista 3,2025-12-25 20:00,18.00,yes
+B-00079,Raquel Alonso,raquelalonso72@example.com,658-01-04-09,Madrid,Pista 6,2025-12-25 21:00,26.00,yes
+B-00080,Julia Romero,julia.romero@example.com,637478328,Las Rozas,Pista 4,2025-12-28 15:00,16.00,yes
+B-00081,LORENA MORALES ,lorena.morales@example.net,686 890 547,Pozuelo de Alarcón,Pista 2,2025-12-28 18:00,22.00,yes
+B-00082,Alba Ortiz,alba.ortiz15@example.com,683897592,Las Rozas,Pista 1,2025-12-30 21:00,20.00,yes
+B-00083,Carlos Garrido,carlos_GarrIdo@ExamplE.COm,682584224,Alcobendas,Pista 4,2025-12-31 08:00,12.00,yes
+B-00084,Raquel Alonso,raquelalonso72@example.com,658010409,Madrid,Pista 2,2026-01-01 20:00,20.00,yes
+B-00085,Cristina Díaz,cristina.diaz@example.com,632557059,Majadahonda,Pista 6,2026-01-01 21:00,26.00,yes
+B-00086,Raquel Alonso,rAquelalOnSo72@ExAmPlE.COM,658010409,Madrid,Pista 4,2026-01-01 21:00,18.00,yes
+B-00087,Marcos Martín,,606-80-16-50,Boadilla del Monte,Pista 6,2026-01-04 08:00,22.00,yes
+B-00088,ADRIÁN RUBIO, adrian.rubio24@example.net,635 995 142,Pozuelo de Alarcón,Pista 3,2026-01-05 21:00,18.00,
+B-00089,Mónica Ortega,monica.ortega@example.net,678 636 521,Boadilla del Monte,Pista 2,2026-01-06 08:00,14.00,
+B-00090,Tomas Rubio,tomasrubio94@example.net,656416039,Madrid,Pista 2,2026-01-06 10:00,16.00,no
+B-00091,Tomás Rubio,tomas.rubio61@example.org,656416039,Madrid,Pista 1,2026-01-06 10:00,16.00,
+B-00092,Tomás  Rubio,tomasrubio94@example.net,656416039,Madrid,Pista 2,2026-01-06 12:00,16.00,no
+B-00093,Verónica Torres,veronica.torres99@example.com,651801790,Madrid,Pista 4,2026-01-06 17:00,14.00,yes
+B-00094,Alba Ortiz,alba.ortiz15@example.com,683897592,Las Rozas,Pista 2,2026-01-08 10:00,16.00,yes
+B-00095,Alba Castillo,alba.castillo@example.net,722 588 552,Las Rozas,Pista 2,2026-01-08 20:00,20.00,yes
+B-00096,Eva Santos,eva.santos@example.org,(+34) 694 396 108,Pozuelo de Alarcón,Pista 3,2026-01-13 09:00,12.00,no
+B-00097,Adrián Domínguez,adrian_dominguez@example.net,601 137 563,Las Rozas,Pista 5,2026-01-15 09:00,20.00,yes
+B-00098,patricia ruiz,pruiz@examPLe.nEt,654535614,Madrid,Pista 6,2026-01-15 17:00,22.00,
+B-00099,Verónica Torres,veronica.torres99@example.com,651801790,Madrid,Pista 6,2026-01-16 09:00,20.00,yes
+B-00100,Alba Castillo,alba.castillo@example.net,722 588 552,Las Rozas,Pista 6,2026-01-17 20:00,28.00,yes
+B-00101,710 124 863,alvaro_vazquez@example.com,710124863,Pozuelo de Alarcón,Pista 4,2026-01-19 20:00,18.00,no
+B-00102,Mónica Ortega,MOniCa.oRtega@exAMPlE.nEt,(+34) 678 636 521,Boadilla del Monte,Pista 6,2026-01-20 08:00,20.00,
+B-00103,Mónica Ortega,monica.ortega+news@example.net,678636521,Boadilla del Monte,Pista 6,2026-01-20 08:00,20.00,
+B-00104,Patricia Ruiz,pruiz@example.net,(+34) 654 535 614,Madrid,Pista 4,2026-01-22 19:00,18.00,
+B-00105,Héctor Méndez,hector.mendez@example.net,671-25-86-68,Pozuelo de Alarcón,Pista 6,2026-01-23 10:00,22.00,
+B-00106,Raquel Garrido, RaquElgArRidO46@eXaMPlE.net,+34 668758621,Las Rozas,Pista 6,2026-01-23 20:00,26.00,
+B-00107,Javier Moreno ,javier.moreno38+pistas@example.net,604338853,Las Rozas,Pista 2,2026-01-23 20:00,20.00,
+B-00108,IRENE RUIZ,,649749305,Alcobendas,Pista 5,2026-01-23 21:00,26.00,yes
+B-00109,Nuria Domínguez,nuria.dominguez@example.net,644 452 808,Madrid,Pista 1,2026-01-25 10:00,18.00,yes
+B-00110,Ignacio Rubio,irubio@example.org,604 496 936,Pozuelo de Alarcón,Pista 3,2026-01-26 19:00,18.00,yes
+B-00111,Carmen Jiménez,carmen.jimenez@example.net,(+34) 677 429 353,Boadilla del Monte,Pista 1,2026-01-28 18:00,20.00,
+B-00112,maría ramírez,maria.ramirez@example.net,+34 681511256,Madrid,Pista 3,2026-01-29 08:00,12.00,yes
+B-00113,Alba Castillo,alba.castillo@example.net,722-58-85-52,Las Rozas,Pista 1,2026-01-29 20:00,20.00,yes
+B-00114,Carmen Jiménez,carmen.jimenez@example.net,(+34) 677 429 353,Boadilla del Monte,Pista 5,2026-01-30 09:00,20.00,
+B-00115,Eva Santos,eva.santos@example.org,(+34) 694 396 108,Pozuelo de Alarcón,Pista 6,2026-02-01 12:00,24.00,no
+B-00116,Manuel Moreno,manuelmoreno81@example.net,665 615 319,Alcobendas,Pista 5,2026-02-01 18:00,28.00,yes
+B-00117,carmen navarro,beatriz.navarro88@example.net ,672 000 866,Pozuelo de Alarcón,Pista 2,2026-02-02 10:00,16.00,yes
+B-00117,carmen navarro,beatriz.navarro88@example.net ,672 000 866,Pozuelo de Alarcón,Pista 2,2026-02-02 10:00,16.00,yes
+B-00118,Silvia Morales,silvia.morales@example.com,644 778 069,Pozuelo de Alarcón,Pista 6,2026-02-02 18:00,26.00,yes
+B-00119,ÁLVARO VÁZQUEZ,alvaro_vazquez@example.com,710 124 863,Pozuelo de Alarcón,Pista 2,2026-02-02 20:00,20.00,
+B-00120,Natalia  Álvarez,natalia.alvarez37@example.org,694163129,Pozuelo de Alarcón,Pista 3,2026-02-10 21:00,18.00,yes
+B-00121,David Martín,david_martin@example.org,789809701,Pozuelo de Alarcón,Pista 4,2026-02-11 09:00,12.00,
+B-00122,Alba Ortiz,alba.ortiz15@example.com,683 897 592,Las Rozas,Pista 1,2026-02-12 13:00,16.00,
+B-00123,María Morales,mmorales@example.net,602440086,Boadilla del Monte,Pista 5,2026-02-12 18:00,26.00,yes
+B-00124,Alba Castillo,alba.castillo@example.net,+34722588552,Las Rozas,Pista 1,2026-02-12 20:00,20.00,yes
+B-00125,Eva Santos,eva.santos@example.org,694 396 108,Pozuelo de Alarcón,Pista 3,2026-02-12 21:00,18.00,no
+B-00126,Clara Ruiz,clara_ruiz@example.com,687551065,Majadahonda,Pista 4,2026-02-13 18:00,18.00,
+B-00127,Javier Vázquez,javier.vazquez@example.com ,612 553 088,Alcobendas,Pista 2,2026-02-14 17:00,18.00,yes
+B-00128,Laura Molina,lauramolina34@example.org,792425656,Pozuelo de Alarcón,Pista 3,2026-02-17 18:00,18.00,no
+B-00129,DAVID  MARTÍN,david_martin+news@example.org,789 809 701,Pozuelo de Alarcón,Pista 6,2026-02-19 09:00,20.00,no
+B-00130,David Martín,daViD_MArtin@eXaMplE.ORg,789809701,Pozuelo de Alarcón,Pista 1,2026-02-19 09:00,14.00,
+B-00131,IRENE RUIZ,ireneruiz84@example.org,649 749 305,Alcobendas,Pista 5,2026-02-20 09:00,20.00,
+B-00132,Rocío Moreno,roCIO.mOrEno97@eXaMPLE.nEt,682 636 102,Pozuelo de Alarcón,Pista 3,2026-02-20 21:00,18.00,yes
+B-00133,Daniel Ortega,danielortega69@example.net,696-18-90-86,Alcobendas,Pista 5,2026-02-21 20:00,28.00,yes
+B-00134,gonzalo marín,gonzalo.marin20@example.net,618296786,Madrid,Pista 4,2026-02-24 20:00,18.00,yes
+B-00135,David Martín,dAVId_martIn@exAmple.org,789 809 701,Pozuelo de Alarcón,Pista 2,2026-02-26 09:00,14.00,no
+B-00136,Alba Ortiz,alba.ortiz15@example.com,683897592,Las Rozas,Pista 2,2026-02-26 10:00,16.00,yes
+B-00137,Sergio López ,sergio_lopez@example.org,+34657637552,Alcobendas,Pista 3,2026-02-26 18:00,18.00,yes
+B-00138,David Martín,david_martin@example.org,789809701,Pozuelo de Alarcón,Pista 6,2026-02-28 09:00,22.00,
+B-00139,Gonzalo Marín,gonzalo.marin20@example.net,618 296 786,Madrid,Pista 4,2026-02-28 21:00,20.00,
+B-00140,Gonzalo Marín,gonzalo.marin20@example.net,618-29-67-86,Madrid,Pista 5,2026-03-01 20:00,28.00,
+B-00141,MARCOS GARRIDO,marcos.garrido@example.net,686418258,Las Rozas,Pista 3,2026-03-03 16:00,14.00,yes
+B-00142,Natalia Álvarez,natalia.alvarez37@example.org,+34 694163129,Pozuelo de Alarcón,Pista 3,2026-03-03 21:00,18.00,
+B-00143,Rocío  González,rocio.gonzalez@example.net,+34 609818325,Pozuelo de Alarcón,Pista 2,2026-03-03 21:00,20.00,
+B-00144,Eva Medina,emedina@example.net,798653882,Madrid,Pista 6,2026-03-08 08:00,22.00,no
+B-00145,David Martín,david_martin@example.org,789 809 701,Pozuelo de Alarcón,Pista 3,2026-03-09 15:00,14.00,no
+B-00146,Gonzalo Marín,gonzalo.marin20@example.net,618296786,Madrid,Pista 6,2026-03-10 20:00,26.00,yes
+B-00147,Carmen Jiménez,carmen.jimenez@example.net,677429353,Boadilla del Monte,Pista 1,2026-03-13 09:00,14.00,
+B-00148,IRENE RUIZ,ireneruiz84@example.org,649749305,Alcobendas,Pista 6,2026-03-13 21:00,26.00,yes
+B-00149,Inés Serrano,lauraserrano64@example.com,687-53-12-01,Boadilla del Monte,Pista 4,2026-03-13 21:00,18.00,
+B-00150,JAVIER TORRES,javier.torres@example.net,+34607906989,Boadilla del Monte,Pista 4,2026-03-15 20:00,20.00,yes
+B-00151,PATRICIA RUIZ,pruIz@ExAmPle.net,654 535 614,Madrid,Pista 5,2026-03-16 20:00,26.00,yes
+B-00152,Marcos Garrido,marcos.garrido@example.net,686418258,Las Rozas,Pista 1,2026-03-17 09:00,14.00,no
+B-00153,manuel delgado ,manuEl.DeLgado@exaMple.org,668215180,Madrid,Pista 6,2026-03-17 19:00,26.00,
+B-00154,Rocío Martín,rociomartin37@example.net,601 101 884,Las Rozas,Pista 6,2026-03-17 21:00,26.00,
+B-00155,Javier Vázquez,javier.vazquez@example.com,612553088,Alcobendas,Pista 5,2026-03-21 12:00,24.00,yes
+B-00156,Carlos  Gutiérrez,carlos_gutierrez@example.com,681248959,Madrid,Pista 2,2026-03-22 08:00,16.00,
+B-00157,Luis Castillo,luis_castillo@example.com,644034037,Pozuelo de Alarcón,Pista 5,2026-03-24 21:00,26.00,yes
+B-00158,Monica Marin,monica_marin@example.net,610147980,Madrid,Pista 2,2026-03-25 20:00,20.00,no
+B-00159,Cristina Ramírez,cristina_ramirez@example.org,+34630169297,Boadilla del Monte,Pista 6,2026-03-26 14:00,22.00,yes
+B-00160,Carmen Jiménez,carmen.jimenez@example.net,+34 677429353,Boadilla del Monte,Pista 4,2026-04-01 09:00,12.00,
+B-00160,Carmen Jiménez,carmen.jimenez@example.net,+34 677429353,Boadilla del Monte,Pista 4,2026-04-01 09:00,12.00,
+B-00161,Marta Domínguez,martadominguez41@example.com,661 149 117,Pozuelo de Alarcón,Pista 1,2026-04-01 15:00,16.00,
+B-00162,Sara Ortega,sara.ortega@example.net,604609086,Pozuelo de Alarcón,Pista 1,2026-04-02 09:00,14.00,
+B-00163,Carmen Jiménez,carmen.jimenez@example.net,677429353,Boadilla del Monte,Pista 3,2026-04-02 17:00,14.00,
+B-00164,Julia Romero,julia.romero@example.com,637478328,Las Rozas,Pista 5,2026-04-05 20:00,28.00,yes
+B-00165,CARLOS GUTIÉRREZ,carlos_gutierrez@example.com,681 248 959,Madrid,Pista 3,2026-04-06 08:00,12.00,
+B-00166,Natalia Álvarez,natalia.alvarez37+club@example.org,694163129,Pozuelo de Alarcón,Pista 6,2026-04-07 16:00,22.00,yes
+B-00167,Luis Castillo,luis_castillo@example.com,644 034 037,Pozuelo de Alarcón,Pista 2,2026-04-07 21:00,20.00,yes
+B-00168,Javier Ruiz, javierruiz90@example.com,691 770 575,Boadilla del Monte,Pista 2,2026-04-09 19:00,20.00,
+B-00169,PATRICIA MEDINA,pmedina@example.com,775 831 199,Alcobendas,Pista 3,2026-04-10 18:00,18.00,yes
+B-00170,Javier Moreno,javier.moreno38@example.net,+34604338853,Las Rozas,Pista 3,2026-04-10 20:00,18.00,
+B-00171,Natalia Álvarez,naTaLIa.aLvarEZ37@EXampLe.orG,694 163 129,Pozuelo de Alarcón,Pista 1,2026-04-14 21:00,20.00,yes
+B-00172,HÉCTOR  GARCÍA,HEctOr_gArcia@eXAmPle.com,+34650484006,Las Rozas,Pista 6,2026-04-15 14:00,22.00,
+B-00173,Clara Ruiz,clara_ruiz@example.com,+34687551065,Majadahonda,Pista 6,2026-04-17 08:00,20.00,
+B-00174,Inés Castro,icastro@example.org,647-67-28-59,Majadahonda,Pista 2,2026-04-18 13:00,18.00,yes
+B-00175,IRENE RUIZ,ireneruiz84@example.org,649 749 305,Alcobendas,Pista 3,2026-04-20 21:00,18.00,yes
+B-00176,Javier Ruiz,javierruiz90@example.com,+34691770575,Boadilla del Monte,Pista 1,2026-04-21 18:00,20.00,no
+B-00177,alberto garcía,aLbErtO.GArcia73@ExampLe.orG,658 367 563,Pozuelo de Alarcón,Pista 1,2026-04-22 20:00,20.00,yes
+B-00178,ENRIQUE MARTINEZ,enrique_martinez@example.com,684637448,Pozuelo de Alarcón,Pista 6,2026-04-23 08:00,20.00,yes
+B-00178,ENRIQUE MARTINEZ,enrique_martinez@example.com,684637448,Pozuelo de Alarcón,Pista 6,2026-04-23 08:00,20.00,yes
+B-00179,Adrián Domínguez,adriandominguez70+pistas@example.net,601-13-75-63,Las Rozas,Pista 2,2026-04-23 09:00,14.00,yes
+B-00180,Beatriz Domínguez,,655-88-99-71,Madrid,Pista 5,2026-04-23 21:00,26.00,yes
+B-00181,Luis Guerrero,luisguerrero91@example.org,789-32-61-83,Pozuelo de Alarcón,Pista 6,2026-05-03 20:00,28.00,yes
+B-00182,Javier Ruiz,,691-77-05-75,Boadilla del Monte,Pista 5,2026-05-05 09:00,20.00,no
+B-00183,Raquel Pérez,raquelperez40@example.org,+34628081706,Pozuelo de Alarcón,Pista 1,2026-05-05 19:00,20.00,yes
+B-00184,Enrique Martínez, enrique_martinez@example.com,684 637 448,Pozuelo de Alarcón,Pista 3,2026-05-07 08:00,12.00,yes
+B-00185,julia romero,julia.romero@example.com,637-47-83-28,Las Rozas,Pista 5,2026-05-10 20:00,28.00,no
+B-00186,616 207 739,nuria.medina@example.com,616207739,Madrid,Pista 6,2026-05-11 20:00,26.00,yes
+B-00187,Héctor García,hector_garcia@example.com,650 484 006,Las Rozas,Pista 4,2026-05-12 20:00,18.00,
+B-00188,Luis Medina,LuIS.medina5@ExampLE.org,620-21-32-98,Las Rozas,Pista 5,2026-05-16 19:00,28.00,
+B-00189,BEATRIZ NAVARRO,beatriz.navarro88@example.net,672 000 866,Pozuelo de Alarcón,Pista 3,2026-05-17 21:00,20.00,
+B-00190,Carlos Gutiérrez,carlos_gutierrez@example.com,+34 681248959,Madrid,Pista 2,2026-05-18 08:00,14.00,
+B-00191,IGNACIO RUBIO,irubio@example.org,(+34) 604 496 936,Pozuelo de Alarcón,Pista 5,2026-05-18 19:00,26.00,yes
+B-00192,Marcos Martin,mmartin@example.org,(+34) 606 801 650,Boadilla del Monte,Pista 4,2026-05-19 10:00,14.00,yes
+B-00193,Rocío González,rgonzalez@example.org,609-81-83-25,Pozuelo de Alarcón,Pista 5,2026-05-19 21:00,26.00,no
+B-00194,Enrique Martínez,enrique_martinez@example.com,+34 684637448,Pozuelo de Alarcón,Pista 3,2026-05-22 08:00,12.00,yes
+B-00195,Inés Díaz,inesdiaz22@example.com,622294751,Alcobendas,Pista 3,2026-05-24 10:00,16.00,no
+B-00196,Lorena Morales,lorena.morales@example.net,686 890 547,Pozuelo de Alarcón,Pista 6,2026-05-24 12:00,24.00,yes
+B-00197,ENRIQUE MARTÍNEZ,enrique_martinez@example.com,(+34) 684 637 448,Pozuelo de Alarcón,Pista 5,2026-05-25 08:00,20.00,yes
+B-00198,Manuel Martínez,manuel_martinez@example.org,601050919,Alcobendas,Pista 4,2026-05-25 08:00,12.00,yes
+B-00198,Manuel Martínez,manuel_martinez@example.org,601050919,Alcobendas,Pista 4,2026-05-25 08:00,12.00,yes
+B-00199,ignacio alonso,iGNaciO.alonSO@examPle.net,672 876 462,Pozuelo de Alarcón,Pista 5,2026-05-25 20:00,26.00,
+B-00200,IRENE GIL,irenegil51@example.org,643 936 814,Pozuelo de Alarcón,Pista 6,2026-05-26 18:00,26.00,no
+B-00201,Manuel Delgado , mAnuEL.DElgado@ExamPlE.oRg,668215180,Madrid,Pista 6,2026-05-26 19:00,26.00,yes
+B-00202,Beatriz González,beatriz.gonzalez@example.com,675741155,Majadahonda,Pista 6,2026-05-31 21:00,28.00,no
+B-00203,Tomás Cortés,tomas.cortes72@example.com,638908396,Pozuelo de Alarcón,Pista 3,2026-06-04 08:00,12.00,
+B-00204,PATRICIA MEDINA,pmedina@example.com,(+34) 775 831 199,Alcobendas,Pista 4,2026-06-05 18:00,18.00,yes
+B-00205,Adrián Navarro,beatriz.navarro88@example.net,672000866,Pozuelo de Alarcón,Pista 6,2026-06-08 20:00,26.00,yes
+B-00206,Marcos Garrido,marCos.gArrIdO@example.nEt,686418258,Las Rozas,Pista 3,2026-06-09 09:00,12.00,no
+B-00207,laura serrano,lauraserrano64@example.com,687 531 201,Boadilla del Monte,Pista 3,2026-06-09 09:00,12.00,
+B-00208,Víctor Hernández,victor_hernandez@example.com,637 860 278,Majadahonda,Pista 4,2026-06-12 16:00,14.00,no
+B-00209,Beatriz Domínguez,beatriz.dominguez@example.com,655889971,Madrid,Pista 1,2026-06-13 20:00,22.00,yes
+B-00210,Nuria Medina,nuria.medina@example.com,+34616207739,Madrid,Pista 1,2026-06-15 20:00,20.00,yes
+B-00211,Raúl Rubio,raul_rubio@example.org,647670339,Alcobendas,Pista 3,2026-06-18 08:00,12.00,
+B-00212,manuel garcía ,manuel_garcia@example.org,617027598,Madrid,Pista 3,2026-06-18 18:00,18.00,yes
+B-00213,Rafael Jiménez,rafael.jimenez30@example.com,642-03-31-61,Madrid,Pista 4,2026-06-18 18:00,18.00,
+B-00214,Luis Castro,danielcastro18@example.org,(+34) 674 720 867,Madrid,Pista 6,2026-06-18 20:00,26.00,yes
+B-00215,Guillermo Álvarez,guillermo.alvarez@example.net,+34 615409063,Pozuelo de Alarcón,Pista 6,2026-06-19 15:00,22.00,no
+B-00216,Beatriz Domínguez,beatriz.dominguez@example.com,655 889 971,Madrid,Pista 4,2026-06-21 08:00,14.00,no
+B-00217,Silvia Ramos,sramos@example.com,693-79-08-25,Pozuelo de Alarcón,Pista 1,2026-06-25 09:00,14.00,yes
+B-00218,Rocío Cano,clara.cano73@example.net,647706186,Madrid,Pista 1,2026-06-25 18:00,20.00,
+B-00219,Ignacio  Medina,ignacio_medina+news@example.org,618-74-96-46,Las Rozas,Pista 6,2026-06-25 21:00,26.00,yes
+B-00220,Clara Cano,clara.cano73@example.net,647706186,Madrid,Pista 1,2026-06-27 08:00,16.00,
+B-00221,HÉCTOR GARCÍA,hector_garcia@example.com,650 484 006,Las Rozas,Pista 6,2026-06-27 09:00,22.00,
+B-00222,Patricia Medina,pmedina+news@example.com,775-83-11-99,Alcobendas,Pista 1,2026-06-27 18:00,22.00,no
+B-00223,Rubén Gutiérrez,rgutierrez@example.org,634774816,Majadahonda,Pista 1,2026-06-30 15:00,16.00,
+B-00224,Rocío Martín,rociomartin37+club@example.net,601-10-18-84,Las Rozas,Pista 6,2026-06-30 21:00,26.00,yes
+B-00225,Raquel Blanco,raquel.blanco@example.org,648325111,Pozuelo de Alarcón,Pista 2,2026-06-30 21:00,20.00,
+B-00226,Lorena Álvarez,lorena.alvarez25@example.net,660 545 605,Majadahonda,Pista 6,2026-07-02 17:00,22.00,
+B-00227,Silvia  Ramos,sramos@example.com,693 790 825,Pozuelo de Alarcón,Pista 5,2026-07-03 10:00,22.00,
+B-00228,Laura González,laura.gonzalez@example.org,699895888,Madrid,Pista 5,2026-07-03 18:00,26.00,yes
+B-00229,Andrés Molina ,andres.molina38@example.com,+34 616462354,Boadilla del Monte,Pista 2,2026-07-09 13:00,16.00,yes
+B-00230,NATALIA PÉREZ,natalia.perez+tenis@example.com,+34637932981,Majadahonda,Pista 1,2026-07-09 21:00,20.00,yes
+B-00231,Carlos Serrano,carlos.serrano@example.com,649917871,Madrid,Pista 1,2026-07-14 19:00,20.00,
+B-00232,Alberto García,alberto.garcia73@example.org,658 367 563,Pozuelo de Alarcón,Pista 1,2026-07-15 19:00,20.00,no
+B-00233,andrés marín,gonzalo.marin20@example.net,+34 618296786,Madrid,Pista 3,2026-07-16 21:00,18.00,
+B-00234,Tomás Alonso ,tomas.alonso37@example.org,(+34) 654 413 241,Alcobendas,Pista 3,2026-07-18 19:00,20.00,
+B-00235,Julia Muñoz,jmunoz@example.net,662 204 607,Madrid,Pista 3,2026-07-20 15:00,14.00,
+B-00236,Héctor García, hector_garcia@example.com,650 484 006,Las Rozas,Pista 5,2026-07-22 09:00,20.00,
+B-00237,TOMÁS CORTÉS,tomas.cortes95@example.com,+34638908396,Pozuelo de Alarcón,Pista 5,2026-07-23 08:00,20.00,
+B-00238,María Guerrero,mguerrero@example.net,661 095 926,Madrid,Pista 2,2026-07-23 18:00,20.00,yes
+B-00239,Noelia Ramírez,noeliaramirez83@example.org,671089570,Majadahonda,Pista 6,2026-07-24 16:00,22.00,yes
+B-00240,ROCÍO CANO,clara.cano73+tenis@example.net,+34647706186,Madrid,Pista 6,2026-07-24 18:00,26.00,yes
+B-00241,Daniel Castro,danielcastro18@example.org,674 720 867,Madrid,Pista 4,2026-07-24 20:00,18.00,
+B-00242,PABLO PRIETO,pablo.prieto@example.org,+34605509905,Madrid,Pista 3,2026-07-25 08:00,14.00,yes
+B-00243,BEATRIZ NAVARRO,BEatriz.navarrO88@eXAmPLe.Net,672-00-08-66,Pozuelo de Alarcón,Pista 1,2026-07-26 12:00,18.00,yes
+B-00244,David Cortés,david_cortes@example.org,607737174,Madrid,Pista 1,2026-07-28 10:00,16.00,yes
+B-00245,Héctor García,hector_garcia@example.com,650 484 006,Las Rozas,Pista 1,2026-07-29 09:00,14.00,
+B-00246,Rafael Jiménez,rafael.jimenez30@example.com ,642 033 161,Madrid,Pista 6,2026-07-30 17:00,22.00,yes
+B-00247,Rocio Cano,clara.cano73@example.net,647 706 186,Madrid,Pista 2,2026-07-30 18:00,20.00,yes
+B-00248,Pablo Delgado,pablo_delgado@example.net,646-77-95-90,Madrid,Pista 3,2026-07-31 08:00,12.00,
+B-00249,Pablo Delgado,pablo_delgado@example.net,646 779 590,Madrid,Pista 1,2026-08-01 08:00,16.00,
+B-00250,681 248 959,carlos_gutierrez@example.com,681 248 959,Madrid,Pista 6,2026-08-02 08:00,22.00,
+B-00251,Guillermo Ramos,guillermo.ramos@example.com,609188769,Las Rozas,Pista 3,2026-08-06 08:00,12.00,yes
+B-00252,Javier Vázquez,javier.vazquez@example.com,612 553 088,Alcobendas,Pista 1,2026-08-08 08:00,16.00,yes
+B-00253,Carmen Gil,cARMengIl65@exaMple.orG,+34609416961,Madrid,Pista 3,2026-08-10 18:00,18.00,
+B-00254,Nuria Medina,nuria.medina@example.com,616207739,Madrid,Pista 1,2026-08-10 20:00,20.00,yes
+B-00255,Noelia Ramírez, noeLiarAmIrEZ83@example.oRG,671089570,Majadahonda,Pista 5,2026-08-11 15:00,22.00,yes
+B-00256,Sara  Ortega, sara.ortega@example.net,604 609 086,Pozuelo de Alarcón,Pista 5,2026-08-13 09:00,20.00,
+B-00257,Inés Castro,icastro@example.org,647672859,Majadahonda,Pista 5,2026-08-15 14:00,24.00,yes
+B-00258,MIGUEL CASTRO,miguelcastro66+news@example.org,780 286 686,Madrid,Pista 6,2026-08-16 20:00,28.00,
+B-00259,Luis Castillo,luis_castillo@example.com,644034037,Pozuelo de Alarcón,Pista 6,2026-08-16 21:00,28.00,yes
+B-00260,Ignacio Rubio,ignaciorubio50@example.net,+34604496936,Pozuelo de Alarcón,Pista 6,2026-08-17 19:00,26.00,yes
+B-00261,NOELIA CANO,clara.cano73@example.net,647 706 186,Madrid,Pista 3,2026-08-19 19:00,18.00,
+B-00262,Rocío Cano,clara.cano73@example.net,647-70-61-86,Madrid,Pista 4,2026-08-20 12:00,14.00,yes
+B-00263,Manuel García,manuel_garcia@example.org,617027598,Madrid,Pista 6,2026-08-20 21:00,26.00,yes
+B-00264,Víctor Hernández,victor.hernandez24@example.com,(+34) 637 860 278,Majadahonda,Pista 1,2026-08-21 19:00,20.00,no
+B-00265,Noelia Ramírez,noeliaramirez83@example.org,671 089 570,Majadahonda,Pista 2,2026-08-22 18:00,22.00,yes
+B-00266,daniel castro,danielcastro18@example.org,674720867,Madrid,Pista 6,2026-08-23 08:00,22.00,yes
+B-00267,Rubén Gutiérrez,rgutierrez@example.org ,634774816,Majadahonda,Pista 5,2026-08-25 09:00,20.00,
+B-00268,Andrés García ,andresgarcia5+tenis@example.org,622750206,Alcobendas,Pista 6,2026-08-25 20:00,26.00,
+B-00269,Andrés García,andresgarcia5@example.org,622 750 206,Alcobendas,Pista 6,2026-08-27 18:00,26.00,no
+B-00270,Tomás Alonso,tomas.alonso37@example.org,654413241,Alcobendas,Pista 1,2026-08-29 19:00,22.00,yes
+B-00271,mónica marín,monica_marin@example.net,610 147 980,Madrid,Pista 2,2026-08-29 20:00,22.00,no
+B-00272,PATRICIA CANO,pcano@example.com,675601934,Pozuelo de Alarcón,Pista 4,2026-08-30 09:00,14.00,
+B-00273,Rafael Jiménez ,rafael.jimeNEZ30@exaMple.Com ,+34 642033161,Madrid,Pista 2,2026-08-30 09:00,16.00,yes
+B-00274,carmen gil,carmengil65@example.org,609 416 961,Madrid,Pista 6,2026-08-31 11:00,22.00,yes
+B-00275,Nuria Medina,nuria.medina@example.com,616 207 739,Madrid,Pista 6,2026-09-01 20:00,26.00,yes
+B-00276,elena sánchez,elena_sanchez+news@example.com,776 454 665,Pozuelo de Alarcón,Pista 2,2026-09-02 10:00,16.00,yes
+B-00277,Enrique Martínez,enrique_martinez@example.com,(+34) 684 637 448,Pozuelo de Alarcón,Pista 4,2026-09-03 21:00,18.00,
+B-00278,maría muñoz,maria_munoz@example.org,(+34) 665 025 005,Las Rozas,Pista 5,2026-09-04 10:00,22.00,yes
+B-00279,Noelia Ramírez,noeliARamiREZ83@examplE.orG,671 089 570,Majadahonda,Pista 5,2026-09-04 16:00,22.00,yes
+B-00280,Eva Jiménez,eva.jimenez93@example.com,641 377 444,Pozuelo de Alarcón,Pista 3,2026-09-05 09:00,14.00,
+B-00281,Verónica Suárez,veronicasuarez17@example.com,671 635 044,Pozuelo de Alarcón,Pista 2,2026-09-06 14:00,18.00,no
+B-00282,Sara Morales,sara.morales@example.org,659 732 904,Alcobendas,Pista 6,2026-09-07 08:00,20.00,
+B-00283,Rubén Gutiérrez,rgutierrez@example.org,634 774 816,Majadahonda,Pista 1,2026-09-08 12:00,16.00,
+B-00284,Alberto Garcia,alberto.garcia73@example.org,+34 658367563,Pozuelo de Alarcón,Pista 2,2026-09-09 12:00,16.00,no
+B-00285,Beatriz Castillo,beatriz.castillo49@example.com,618 669 256,Alcobendas,Pista 4,2026-09-09 21:00,18.00,
+B-00286,Elena Sánchez,elena_sanchez@example.com,(+34) 776 454 665,Pozuelo de Alarcón,Pista 2,2026-09-10 10:00,16.00,yes
+B-00287,Irene Cortés,irene_cortes@example.net,(+34) 602 435 968,Alcobendas,Pista 4,2026-09-10 10:00,14.00,
+B-00288,Óscar González,oscargonzalez1@example.net,736100571,Las Rozas,Pista 1,2026-09-10 10:00,16.00,
+B-00289,Andrés Molina,Andres.MoLIna38@example.Com,616-46-23-54,Boadilla del Monte,Pista 3,2026-09-10 12:00,14.00,yes
+B-00290,Natalia Hernández,nhERnanDEz@example.org,690 619 197,Madrid,Pista 4,2026-09-11 08:00,12.00,
+B-00291,Luis Guerrero,luisguerrero91@example.org,789 326 183,Pozuelo de Alarcón,Pista 2,2026-09-13 20:00,22.00,yes
+B-00292,Tomás Cortés,tomas.cortes72@example.com,(+34) 638 908 396,Pozuelo de Alarcón,Pista 1,2026-09-14 08:00,14.00,
+B-00293,Tomás Alonso , tomas.alonso37@example.org,+34654413241,Alcobendas,Pista 5,2026-09-14 19:00,26.00,yes
+B-00294,Andrés García ,andresgarcia5@example.org,622 750 206,Alcobendas,Pista 1,2026-09-15 20:00,20.00,no
+B-00295,ELENA SANCHEZ,elena_sanchez@example.com,776 454 665,Pozuelo de Alarcón,Pista 2,2026-09-16 08:00,14.00,
+B-00296,Andrés García,andresgarcia5@example.org,622 750 206,Alcobendas,Pista 1,2026-09-18 08:00,14.00,no
+B-00297,raúl romero,raul.romero@example.org,749724296,Alcobendas,Pista 1,2026-09-18 10:00,16.00,yes
+B-00298,JAVIER MORENO,javier.moreno38@example.net,604 338 853,Las Rozas,Pista 4,2026-09-18 20:00,18.00,
+B-00299,Luis Medina,luis.medina5@example.org,620 213 298,Las Rozas,Pista 3,2026-09-19 09:00,14.00,
+B-00300,Andrés García,andresgarcia5@example.org,+34622750206,Alcobendas,Pista 2,2026-09-20 16:00,18.00,
+B-00301,617 027 598,manuel_garcia@example.org,617027598,Madrid,Pista 6,2026-09-21 21:00,26.00,
+B-00302,Javier Ruiz,javierruiz90@example.com,691770575,Boadilla del Monte,Pista 2,2026-09-22 18:00,20.00,
+B-00303,Rocío Martín,RoCiomarTiN37@eXamplE.Net,(+34) 601 101 884,Las Rozas,Pista 6,2026-09-22 21:00,26.00,yes
+B-00304,Tomás Alonso,tomas.alonso37@example.org,654 413 241,Alcobendas,Pista 6,2026-09-25 19:00,26.00,
+B-00305,hugo jiménez,hjimenez@example.org,695 082 926,Las Rozas,Pista 2,2026-09-26 10:00,18.00,
+B-00306,Javier Ruiz,javierruiz90@example.com,691-77-05-75,Boadilla del Monte,Pista 2,2026-09-26 18:00,22.00,no
+B-00307,Julia  Romero,julia.romero@example.com,637 478 328,Las Rozas,Pista 6,2026-09-27 14:00,24.00,no
+B-00308,Silvia Medina,siLViAMeDInA97@exampLe.oRG,(+34) 666 557 738,Las Rozas,Pista 5,2026-09-28 20:00,26.00,
+B-00309,Ignacio Alonso,,+34 672876462,Pozuelo de Alarcón,Pista 1,2026-09-28 20:00,20.00,yes
+B-00310,MANUEL DELGADO,manuel.delgado@example.org,668 215 180,Madrid,Pista 5,2026-09-29 19:00,26.00,yes
+B-00311,Patricia Cano,patricia.cano2+club@example.com,675601934,Pozuelo de Alarcón,Pista 4,2026-09-30 09:00,12.00,
+B-00312,Jorge Díaz,jdiaz@example.net,(+34) 748 385 576,Alcobendas,Pista 3,2026-09-30 19:00,18.00,
+B-00313,Iván Vázquez,ivan_vazquez@example.net,+34664667919,Las Rozas,Pista 6,2026-10-01 10:00,22.00,
+B-00314,Víctor Martínez,viCtOr.marTinEz57@exaMPLe.nEt,619 392 296,Madrid,Pista 2,2026-10-01 20:00,20.00,
+B-00315,ENRIQUE RUIZ,enrique.ruiz@example.com,605 174 466,Pozuelo de Alarcón,Pista 6,2026-10-03 10:00,24.00,yes
+B-00316,Tomás Alonso,,654 413 241,Alcobendas,Pista 2,2026-10-03 13:00,18.00,yes
+B-00317,Lorena Morales,lorena.morales@example.net,686 890 547,Pozuelo de Alarcón,Pista 3,2026-10-04 18:00,20.00,yes
+B-00318,Sofía  Jiménez,sofia.jimenez+pistas@example.com,674 751 792,Boadilla del Monte,Pista 2,2026-10-06 10:00,16.00,no
+B-00319,Fernando  Cano,fcano@example.org,736 004 027,Madrid,Pista 5,2026-10-06 18:00,26.00,
+B-00320,Sara González,saragonzalez28@example.org,648 085 476,Las Rozas,Pista 3,2026-10-06 19:00,18.00,no
+B-00321,Guillermo Álvarez,guillermo.alvarez@example.net,+34 615409063,Pozuelo de Alarcón,Pista 4,2026-10-06 20:00,18.00,
+B-00322,Natalia Hernández,nhErnandez@exAmPLe.oRg,690619197,Madrid,Pista 6,2026-10-07 09:00,20.00,
+B-00323,Beatriz Castillo,beatriz.castillo49@example.com,618 669 256,Alcobendas,Pista 6,2026-10-07 14:00,22.00,
+B-00324,Noelia Cano,clara.cano73@example.net,647 706 186,Madrid,Pista 2,2026-10-07 19:00,20.00,
+B-00325,Beatriz Castillo,beatriz.castillo49@example.com,618669256,Alcobendas,Pista 6,2026-10-07 19:00,26.00,
+B-00326,Víctor  Martínez,victor.martinez57@example.net,619392296,Madrid,Pista 4,2026-10-07 20:00,18.00,
+B-00327,David Iglesias,david.iglesias@example.net,629474726,Las Rozas,Pista 1,2026-10-08 20:00,20.00,
+B-00328,SARA GONZÁLEZ,saragonzalez28@example.org,+34648085476,Las Rozas,Pista 1,2026-10-10 19:00,22.00,no
+B-00329,Carlos Gutiérrez,carlos_gutierrez@example.com,681 248 959,Madrid,Pista 4,2026-10-11 08:00,14.00,
+B-00330,Beatriz Navarro,beatriz.navarro88@example.net,672 000 866,Pozuelo de Alarcón,Pista 1,2026-10-11 12:00,18.00,
+B-00331,Iván Ramos,ivanramos37@example.net,634 184 866,Boadilla del Monte,Pista 1,2026-10-11 14:00,18.00,no
+B-00332,Marcos Martín,mmartin@example.org,606801650,Boadilla del Monte,Pista 1,2026-10-11 18:00,22.00,yes
+B-00333,Irene Gil,irenegil51@example.org,643936814,Pozuelo de Alarcón,Pista 4,2026-10-11 18:00,20.00,no
+B-00334,Laura González,laura_gonzalez+news@example.net,699895888,Madrid,Pista 6,2026-10-11 19:00,28.00,yes
+B-00335,David Iglesias,david.iglesias@example.net,629 474 726,Las Rozas,Pista 1,2026-10-11 20:00,22.00,
+B-00336,Beatriz Castillo,beatriz.castillo49@example.com,(+34) 618 669 256,Alcobendas,Pista 2,2026-10-12 12:00,16.00,
+B-00337,Elena Sánchez,elena_sanchez@example.com,776 454 665,Pozuelo de Alarcón,Pista 5,2026-10-13 10:00,22.00,yes
+B-00338,ELENA SÁNCHEZ,elena_sanchez@example.com,776 454 665,Pozuelo de Alarcón,Pista 4,2026-10-14 10:00,14.00,
+B-00339,Patricia Medina,,775831199,Alcobendas,Pista 6,2026-10-14 18:00,26.00,no
+B-00340,Verónica Suárez,veronicasuarez17@example.com,671635044,Pozuelo de Alarcón,Pista 1,2026-10-14 21:00,20.00,no
+B-00341,irene cortés,irene_cortes@example.net,602435968,Alcobendas,Pista 3,2026-10-15 15:00,14.00,
+B-00342,Guillermo Ramos,guillermo.ramos@example.com,609188769,Las Rozas,Pista 4,2026-10-16 08:00,12.00,yes
+B-00343,silvia suárez,silvia_suarez@example.org,687 356 437,Alcobendas,Pista 1,2026-10-17 20:00,22.00,yes
+B-00344,ROCIO MARTIN,,+34601101884,Las Rozas,Pista 1,2026-10-17 21:00,22.00,yes
+B-00345,EVA CASTRO,danielcastro18@example.org,674-72-08-67,Madrid,Pista 1,2026-10-17 21:00,22.00,no
+B-00346,Luis Guerrero,luisguerrero91@example.org ,789326183,Pozuelo de Alarcón,Pista 6,2026-10-18 14:00,24.00,yes
+B-00347,629 474 726,david.iglesias+tenis@example.net,629474726,Las Rozas,Pista 6,2026-10-18 20:00,28.00,no
+B-00348,David Iglesias,david.iglesias@example.net,629474726,Las Rozas,Pista 1,2026-10-18 21:00,22.00,
+B-00349,Julia Martín, julia_martin@example.org,(+34) 667 640 223,Pozuelo de Alarcón,Pista 1,2026-10-19 18:00,20.00,yes
+B-00350,Rubén Gutiérrez ,rgutierrez@example.org,634774816,Majadahonda,Pista 4,2026-10-20 18:00,18.00,
+B-00351,María Muñoz ,maria_munoz@example.org,(+34) 665 025 005,Las Rozas,Pista 1,2026-10-20 19:00,20.00,yes
+B-00352,Guillermo Serrano,guillermoserrano99@example.com,716 300 654,Madrid,Pista 2,2026-10-20 20:00,20.00,yes
+B-00353,Sara Morales,sara.morales@example.com,659 732 904,Alcobendas,Pista 2,2026-10-22 18:00,20.00,
+B-00354,Andrés Domínguez,andReS_domInGueZ@ExaMpLe.orG,615 704 377,Madrid,Pista 3,2026-10-23 08:00,12.00,yes
+B-00355,Fernando Cano,fCAno@EXample.org,736004027,Madrid,Pista 5,2026-10-23 18:00,26.00,no
+B-00356,Javier Moreno,javier.moreno38@example.net,604 338 853,Las Rozas,Pista 5,2026-10-23 20:00,26.00,
+B-00357,Adrián Domínguez,adrian_dominguez@example.net,601 137 563,Las Rozas,Pista 2,2026-10-24 09:00,16.00,yes
+B-00358,Sara Ortega,SaRA.ortEgA@EXAmPLE.neT,+34 604609086,Pozuelo de Alarcón,Pista 1,2026-10-24 12:00,18.00,yes
+B-00359,Daniel Castro,danielcastro18@example.org,674720867,Madrid,Pista 3,2026-10-25 12:00,16.00,yes
+B-00360,Víctor Martínez,victor.martinez57@example.net,(+34) 619 392 296,Madrid,Pista 5,2026-10-25 18:00,28.00,yes
+B-00361,Inés Rubio,ines_rubio+club@example.com,689-55-44-66,Boadilla del Monte,Pista 4,2026-10-25 19:00,20.00,
+B-00362,David Iglesias, david.iglesias@example.net,629-47-47-26,Las Rozas,Pista 6,2026-10-25 20:00,28.00,no
+B-00363,Fernando Garrido,fernando.garrido@example.com,+34625907483,Pozuelo de Alarcón,Pista 3,2026-10-26 09:00,12.00,
+B-00364,Héctor Moreno, hmoreno@example.org,658372825,Las Rozas,Pista 3,2026-10-26 18:00,18.00,yes
+B-00365,Rubén Gutiérrez,rgutierrez@example.org,634 774 816,Majadahonda,Pista 3,2026-10-27 09:00,12.00,
+B-00366,Guillermo Serrano,guillermoserrano99@example.com,716300654,Madrid,Pista 4,2026-10-27 20:00,18.00,yes
+B-00367,Nuria Medina ,nuria.medina@example.com,616 207 739,Madrid,Pista 3,2026-10-29 19:00,18.00,yes
+B-00368,Manuel García,manuel_garcia@example.org,617027598,Madrid,Pista 5,2026-10-29 21:00,26.00,yes
+B-00369,María Muñoz,maria_munoz@example.org ,(+34) 665 025 005,Las Rozas,Pista 4,2026-10-30 20:00,18.00,yes
+B-00370,Rocío Martín ,rOciOMartin37@exaMple.NET,601101884,Las Rozas,Pista 2,2026-10-31 10:00,18.00,
+B-00371,Nuria Domínguez, nuria.dominguez@example.net,644452808,Madrid,Pista 5,2026-10-31 10:00,24.00,
+B-00372,Fernando Garrido,fernando.garrido@example.com,625 907 483,Pozuelo de Alarcón,Pista 2,2026-10-31 18:00,22.00,
+B-00373,Víctor Martínez,victor.martinez57@example.net,619392296,Madrid,Pista 3,2026-11-01 10:00,16.00,yes
+B-00374,DAVID IGLESIAS,david.iglesias@example.net,+34 629474726,Las Rozas,Pista 5,2026-11-01 20:00,28.00,
+B-00375,PATRICIA MEDINA,pmedina@example.com,775831199,Alcobendas,Pista 2,2026-11-06 18:00,20.00,no
+B-00376,víctor  hernández,victor_hernandez@example.com,637860278,Majadahonda,Pista 4,2026-11-06 19:00,18.00,no
+B-00377,Fernando Cano,fernandocano57@example.net,+34 736004027,Madrid,Pista 5,2026-11-06 21:00,26.00,
+B-00378,Laura  González,laura_gonzalez@example.net,699895888,Madrid,Pista 6,2026-11-08 10:00,24.00,yes
+B-00379,Clara Ramos,cLaRA.ramoS32@example.ORg,658307532,Las Rozas,Pista 3,2026-11-10 17:00,14.00,
+B-00380,Guillermo  Serrano,guillermoserrano99@example.com,716300654,Madrid,Pista 3,2026-11-10 20:00,18.00,
+B-00381,NATALIA HERNÁNDEZ,nhernandez@example.org,690-61-91-97,Madrid,Pista 4,2026-11-11 08:00,12.00,
+B-00382,690 619 197,nhernandez@example.org,690619197,Madrid,Pista 4,2026-11-11 16:00,14.00,
+B-00383,Guillermo Serrano,guillermoserrano99@example.com,(+34) 716 300 654,Madrid,Pista 6,2026-11-14 20:00,28.00,yes
+B-00384,Raquel Blanco,raquel.blanco@example.org,648 325 111,Pozuelo de Alarcón,Pista 4,2026-11-17 21:00,18.00,
+B-00385,natalia hernández,,+34690619197,Madrid,Pista 5,2026-11-18 17:00,22.00,
+B-00386,Marcos Martín ,mmartin@example.org ,606801650,Boadilla del Monte,Pista 4,2026-11-22 10:00,16.00,yes
+B-00387,Patricia Cano,pcano@example.com,675-60-19-34,Pozuelo de Alarcón,Pista 1,2026-11-23 09:00,14.00,
+B-00388,Iván Navarro,iVAnnavARro94@exaMpLE.nET,613 764 307,Alcobendas,Pista 5,2026-11-23 19:00,26.00,yes
+B-00389,Guillermo Serrano,guillermoserrano99@example.com,(+34) 716 300 654,Madrid,Pista 4,2026-11-24 20:00,18.00,yes
+B-00390,ROCÍO GONZÁLEZ,rgonzalez@example.org,609 818 325,Pozuelo de Alarcón,Pista 5,2026-11-24 21:00,26.00,no
+B-00391,Sara Morales,sara.morales@example.com,659-73-29-04,Alcobendas,Pista 6,2026-12-04 18:00,26.00,
+B-00391,Sara Morales,sara.morales@example.com,659-73-29-04,Alcobendas,Pista 6,2026-12-04 18:00,26.00,
+B-00392,Beatriz Domínguez,beatriz.dominguez@example.com,655-88-99-71,Madrid,Pista 2,2026-12-09 08:00,14.00,no

@@ -1,0 +1,151 @@
+ticket_id,customer_email,sold_at,product,amount_eur
+T-00001,jmunoz@example.net,31/07/2025,Raqueta,148.00
+T-00002,SLozano@eXample.neT,07/08/2025,Overgrip x3,6.90
+T-00002,SLozano@eXample.neT,07/08/2025,Overgrip x3,6.90
+T-00003, victorblanco86@example.net,22/08/2025,Overgrip x3,6.90
+T-00004,,24/08/2025,Cordaje y montaje,28.00
+T-00005,nataliagutierrez40@example.com,25/08/2025,Agua,1.50
+T-00006,noeliamendez53@example.org,27/08/2025,Overgrip x3,6.90
+T-00007,juliaguerrero69@example.com,02/09/2025,Bocadillo,5.50
+T-00008,nataliagutierrez40@example.com,09/09/2025,Agua,1.50
+T-00009,ptorres@example.net,13/09/2025,Raqueta,103.00
+T-00010,rmolina+pistas@example.com,16/09/2025,Bote de pelotas,4.50
+T-00011,mblanco@example.org ,17/09/2025,Bocadillo,5.50
+T-00012, jgonzalez+pistas@example.net,18/09/2025,Cuerdas,30.00
+T-00013,adelgado@example.org,18/09/2025,Grip,9.90
+T-00014,alba.iglesias@example.net,29/09/2025,Cuerdas,19.00
+T-00015,lorena.delgado@example.com,04/10/2025,Cordaje y montaje,28.00
+T-00016,manuel.ruiz+pistas@example.org,07/10/2025,Raqueta,143.00
+T-00017,monica_navarro@example.org,12/10/2025,Bocadillo,5.50
+T-00018,rafael.santos@example.com,13/10/2025,Raqueta,125.00
+T-00019,ivan.romero70@example.net,15/10/2025,Cerveza,3.20
+T-00020,nataliagutierrez40@example.com,17/10/2025,Cerveza,3.20
+T-00021,adrian.rubio24@example.net ,18/10/2025,Bote de pelotas,4.50
+T-00022,hugo.medina@example.com,21/10/2025,Raqueta,130.00
+T-00023,javier.torres@example.net,29/10/2025,Agua,1.50
+T-00024,manuel.ruiz@example.org,29/10/2025,Cerveza,3.20
+T-00025,JaVIer_ortEGA@eXAmplE.ORG,10/11/2025,Grip,9.90
+T-00026,maNUEl.ruiz@eXample.org,10/11/2025,Grip,9.90
+T-00027,veronicablanco35+pistas@example.net,13/11/2025,Camiseta club,24.90
+T-00028,adrian.rubio24@example.net,23/11/2025,Cuerdas,26.00
+T-00029,lorENa.delgadO@ExAmpLE.com,24/11/2025,Bocadillo,5.50
+T-00029,lorENa.delgadO@ExAmpLE.com,24/11/2025,Bocadillo,5.50
+T-00030,silvia.morales@example.com,30/11/2025,Agua,1.50
+T-00031,patriciaramirez23@example.net,02/12/2025,Grip,9.90
+T-00032,ivan.romero70@example.net,02/12/2025,Raqueta,96.00
+T-00033,lorena.MORAles@exAmplE.nEt,03/12/2025,Bote de pelotas,4.50
+T-00034,tortiz@example.org,06/12/2025,Agua,1.50
+T-00035,,07/12/2025,Cordaje y montaje,28.00
+T-00036, javier.moreno38@example.net,16/12/2025,Overgrip x3,6.90
+T-00037,AdRIAn.rUbiO24@ExaMPlE.nEt,24/12/2025,Agua,1.50
+T-00038,cristina.diaz@example.com,24/12/2025,Agua,1.50
+T-00039,carlos_ortega+news@example.net,25/12/2025,Cerveza,3.20
+T-00040,manuel.delgado@example.org,01/01/2026,Overgrip x3,6.90
+T-00041,noelialozano48@example.org,14/01/2026,Camiseta club,24.90
+T-00042,alba.castillo@example.net,15/01/2026,Overgrip x3,6.90
+T-00043,veronica.torres99@example.com,16/01/2026,Raqueta,122.00
+T-00044,silviamedina97@example.org ,17/01/2026,Overgrip x3,6.90
+T-00045,patriciaramirez23@example.net,17/01/2026,Overgrip x3,6.90
+T-00046,hector.mendez@example.net,18/01/2026,Camiseta club,24.90
+T-00047,Alba.ortiz15@ExAmple.com,18/01/2026,Bocadillo,5.50
+T-00048,marcos.garrido@example.net,19/01/2026,Raqueta,100.00
+T-00049,clara.prieto@example.com,20/01/2026,Agua,1.50
+T-00050,,25/01/2026,Agua,1.50
+T-00051,,27/01/2026,Cordaje y montaje,28.00
+T-00052,,29/01/2026,Overgrip x3,6.90
+T-00053,enrique.ruiz@example.com,30/01/2026,Cerveza,3.20
+T-00054,alba.ortiz15@example.com,01/02/2026,Agua,1.50
+T-00055,alba.ortiz15@example.com,04/02/2026,Raqueta,141.00
+T-00056,alba.ortiz15@example.com,10/02/2026,Raqueta,93.00
+T-00057,javier.moreno38@example.net,11/02/2026,Cuerdas,19.00
+T-00058,mserrano@example.org,13/02/2026,Cordaje y montaje,28.00
+T-00059,lorena.alvarez25@example.net,17/02/2026,Overgrip x3,6.90
+T-00060,lauramolina34@example.org ,18/02/2026,Bocadillo,5.50
+T-00061, sara.ortega@example.net,20/02/2026,Bocadillo,5.50
+T-00062,david_martin@example.org,04/03/2026,Bocadillo,5.50
+T-00063,sergiocortes78@example.net,05/03/2026,Camiseta club,24.90
+T-00064,silviamedina97@example.org ,06/03/2026,Cerveza,3.20
+T-00065,monica.sanz74@example.com,10/03/2026,Bote de pelotas,4.50
+T-00066,luis.medina5@example.org,21/03/2026,Overgrip x3,6.90
+T-00067,cromero@example.com,27/03/2026,Cerveza,3.20
+T-00068,RGUtIeRrez@ExaMpLe.orG,29/03/2026,Raqueta,153.00
+T-00069,raquel_castro@example.net,06/04/2026,Cordaje y montaje,28.00
+T-00070,enrique.ruiz@example.com,08/04/2026,Bocadillo,5.50
+T-00071,mserrano@example.org,13/04/2026,Overgrip x3,6.90
+T-00072,sofia.jimenez+tenis@example.com,25/04/2026,Raqueta,166.00
+T-00073,jorge.ruiz82@example.net,25/04/2026,Raqueta,134.00
+T-00074,silviamedina97@example.org,30/04/2026,Agua,1.50
+T-00075,fernando_ramos@example.net,03/05/2026,Bocadillo,5.50
+T-00076,rgutierrez@ExaMplE.ORg,05/05/2026,Bote de pelotas,4.50
+T-00077,evamunoz77@example.com,08/05/2026,Overgrip x3,6.90
+T-00078, lgomez@example.net,20/05/2026,Camiseta club,24.90
+T-00079,adominguez@example.org,29/05/2026,Cerveza,3.20
+T-00080,irenelozano42@example.org,03/06/2026,Camiseta club,24.90
+T-00081,manuel.gomez49@example.org,13/06/2026,Grip,9.90
+T-00082,,17/06/2026,Grip,9.90
+T-00083,hugo_dominguez@example.net,20/06/2026,Agua,1.50
+T-00084,natalia.perez@example.com,29/06/2026,Camiseta club,24.90
+T-00085,luisguerrero91@example.org,29/06/2026,Cuerdas,20.00
+T-00086,elena_rodriguez@example.org,01/07/2026,Raqueta,165.00
+T-00087,jmunoz@example.net,04/07/2026,Cordaje y montaje,28.00
+T-00088,hmoreno@example.org,05/07/2026,Overgrip x3,6.90
+T-00089,enrique_martinez@example.com,13/07/2026,Agua,1.50
+T-00090,lucia.santos@example.com,15/07/2026,Grip,9.90
+T-00091,rgutierrez@example.org,17/07/2026,Cordaje y montaje,28.00
+T-00091,rgutierrez@example.org,17/07/2026,Cordaje y montaje,28.00
+T-00092,fortiz@example.com,18/07/2026,Overgrip x3,6.90
+T-00093,luisguerrero91@example.org,26/07/2026,Grip,9.90
+T-00094,javier.moreno38@example.net,26/07/2026,Raqueta,113.00
+T-00095,evamunoz77@example.com ,28/07/2026,Grip,9.90
+T-00096,ManUEL.DElgAdo@eXamPle.oRG,29/07/2026,Grip,9.90
+T-00097,rocIomartin37@exAMple.Net,31/07/2026,Bote de pelotas,4.50
+T-00098,guillermo.alvarez@example.net,02/08/2026,Cerveza,3.20
+T-00099,MoNiCa_marin+club@examplE.nET,05/08/2026,Raqueta,187.00
+T-00100,,12/08/2026,Cerveza,3.20
+T-00101,clara.prieto@example.com,17/08/2026,Bocadillo,5.50
+T-00102,evamunoz77@example.com,17/08/2026,Grip,9.90
+T-00103,guillermo_moreno@example.org,17/08/2026,Raqueta,134.00
+T-00104,julia.gomez@example.org,20/08/2026,Bocadillo,5.50
+T-00105,raquel.suarez49@example.org,21/08/2026,Camiseta club,24.90
+T-00106,mserrano@example.org,21/08/2026,Cordaje y montaje,28.00
+T-00107,tomas.alonso37@example.org,23/08/2026,Cordaje y montaje,28.00
+T-00108,tomas.medina@example.com,23/08/2026,Cerveza,3.20
+T-00109,sdiaz@example.com,30/08/2026,Raqueta,143.00
+T-00110,nhernandez@example.org,01/09/2026,Raqueta,117.00
+T-00111,monica_navarro@example.org,02/09/2026,Grip,9.90
+T-00112,sdiaz@example.com,02/09/2026,Camiseta club,24.90
+T-00113,adrian_alonso@example.org,07/09/2026,Cuerdas,23.00
+T-00114,,09/09/2026,Agua,1.50
+T-00115,alberto.medina4@example.net,10/09/2026,Agua,1.50
+T-00116,clara.vazquez67@example.net,10/09/2026,Raqueta,113.00
+T-00116,clara.vazquez67@example.net,10/09/2026,Raqueta,113.00
+T-00117,maria_munoz@example.org,13/09/2026,Cuerdas,24.00
+T-00118,cromero@example.com,16/09/2026,Raqueta,147.00
+T-00119,RGutieRreZ@exAmPle.oRG,17/09/2026,Grip,9.90
+T-00120,monica.sanz74@example.com,17/09/2026,Bote de pelotas,4.50
+T-00121,sARaGOnzAleZ28@examPlE.Org,23/09/2026,Camiseta club,24.90
+T-00122,NJImeNeZ@Example.Net,25/09/2026,Raqueta,144.00
+T-00123,CromeRo@eXamPle.coM,25/09/2026,Camiseta club,24.90
+T-00124,victor.martinez57@example.net,26/09/2026,Cerveza,3.20
+T-00125,elena.lozano@example.net,29/09/2026,Overgrip x3,6.90
+T-00126,rocio.moreno97@example.net,30/09/2026,Bote de pelotas,4.50
+T-00127,monica_marin@example.net,04/10/2026,Cerveza,3.20
+T-00128,david_ramirez@example.net,04/10/2026,Bocadillo,5.50
+T-00129,carmeNgil65+piSTas@exAmpLE.org,12/10/2026,Cuerdas,20.00
+T-00130,davId.iglEsiAS@ExaMPLe.Net,12/10/2026,Camiseta club,24.90
+T-00131,fernando.garrido@example.com,20/10/2026,Bote de pelotas,4.50
+T-00132,nhernandez@example.org,20/10/2026,Bote de pelotas,4.50
+T-00133,guillermoserrano99@example.com,22/10/2026,Raqueta,110.00
+T-00134,,22/10/2026,Raqueta,166.00
+T-00135,cristina_ramirez@example.org,24/10/2026,Agua,1.50
+T-00136,,28/10/2026,Grip,9.90
+T-00137,victor.lozano@example.org,28/10/2026,Grip,9.90
+T-00138,ignacio_medina+club@example.org,06/11/2026,Cordaje y montaje,28.00
+T-00139,david_ramirez@example.net,07/11/2026,Cuerdas,31.00
+T-00140,nuria.dominguez@example.net,09/11/2026,Grip,9.90
+T-00141,andres.garrido@example.org,10/11/2026,Bocadillo,5.50
+T-00142, clara.ramos32@example.org,13/11/2026,Cerveza,3.20
+T-00143,clara.ramos32@example.org,15/11/2026,Bocadillo,5.50
+T-00144,Clara.RAmOs32@eXAmple.oRg,17/11/2026,Bote de pelotas,4.50
+T-00145,enrique_serrano+news@example.net,20/11/2026,Bocadillo,5.50
+T-00146,clara.ramos32@example.org,03/12/2026,Bote de pelotas,4.50
