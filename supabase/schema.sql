@@ -17,7 +17,7 @@ drop table if exists contact cascade;
 -- ============================================================
 create table contact (
   contact_id        bigserial primary key,
-  email_norm        text unique,          -- atributo de búsqueda, NO clave
+  email_norm        text,                 -- atributo de búsqueda, NO clave (ver índice único parcial abajo)
   phone_norm        text,
   first_name        text,
   last_name         text,
@@ -28,10 +28,16 @@ create table contact (
   consent_source    text,
   consent_date      date,
   playing_level     text,                 -- capa tenis: nivel de juego
+  shared_email      boolean not null default false,  -- el email lo comparten varias personas (familia)
+  needs_review      boolean not null default false,  -- fusionado con confianza media (pase 3): revisar
   merged_into       bigint references contact(contact_id), -- rastro del ID "muerto"
   created_at        timestamptz not null default now()
 );
 create index contact_phone_idx on contact(phone_norm);
+-- Un email = un contacto vivo, SALVO los marcados como email compartido (familias): un UNIQUE normal
+-- los prohibiría. Así la base de datos garantiza la regla en todo lo que no es el caso familiar.
+create unique index contact_email_unique on contact(email_norm)
+  where shared_email = false and merged_into is null;
 
 -- ============================================================
 -- 2. FUENTES CRUDAS · tal como llegan, sin limpiar ni apuntar a contact

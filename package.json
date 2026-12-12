@@ -5,6 +5,8 @@
   "scripts": {
     "data:generate": "node scripts/generate-data.mjs",
     "data:load": "node --env-file=.env.local scripts/load-sources.mjs",
+    "data:resolve": "node --env-file=.env.local scripts/resolve.mjs",
+    "test": "node --test \"lib/**/*.test.ts\"",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
