@@ -7,7 +7,13 @@ import { ConsentBadge, StageBadge } from "../_components/badges";
 
 const PAGE_SIZE = 25;
 
-type Params = { q?: string; stage?: string; consent?: string; page?: string };
+type Params = { q?: string; stage?: string; consent?: string; flag?: string; page?: string };
+
+const FLAG_LABEL: Record<string, string> = {
+  no_email: "Showing only contacts without a usable email",
+  stale: "Showing only contacts with no interaction in the last 24 months",
+  unreachable: "Showing only contacts reachable by no channel",
+};
 
 function href(p: Params, over: Partial<Params>) {
   const merged = { ...p, ...over };
@@ -42,6 +48,10 @@ async function ContactsList({ searchParams }: { searchParams: Promise<Params> })
   if (p.consent === "in") query = query.eq("consent_marketing", true);
   if (p.consent === "out") query = query.eq("consent_marketing", false).not("consent_source", "is", null);
   if (p.consent === "none") query = query.is("consent_source", null);
+  // drill-downs from the data-quality page (same definitions as supabase/migrations/005_data_quality.sql)
+  if (p.flag === "no_email") query = query.is("email_norm", null);
+  if (p.flag === "stale") query = query.or("last_interaction_at.is.null,last_interaction_at.lt.2024-12-10");
+  if (p.flag === "unreachable") query = query.or("consent_marketing.eq.false,and(email_norm.is.null,phone_norm.is.null)");
 
   const from = (page - 1) * PAGE_SIZE;
   const { data, count, error } = await query.order("contact_id").range(from, from + PAGE_SIZE - 1);
@@ -58,6 +68,11 @@ async function ContactsList({ searchParams }: { searchParams: Promise<Params> })
         interactions, never typed in.
       </p>
 
+      {p.flag && FLAG_LABEL[p.flag] && (
+        <p className="mt-4 rounded bg-amber-50 px-3 py-2 text-sm text-amber-900">
+          {FLAG_LABEL[p.flag]}. <Link href="/contacts" className="underline">Remove this filter</Link> · <Link href="/quality" className="underline">Back to data quality</Link>
+        </p>
+      )}
       <form className="mt-6 flex flex-wrap items-end gap-3 text-sm" action="/contacts">
         <label className="flex flex-col gap-1">
           <span className="text-stone-500">Search</span>
