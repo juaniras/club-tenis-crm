@@ -77,7 +77,7 @@ export function toRecords(bookings: RawBooking[], shop: RawShop[], classes: RawC
   const nulls: Record<string, number> = {};
   const track = (label: string, raw: string | null | undefined, out: unknown) => {
     if (out === null) {
-      const k = `${label}: ${(raw ?? '').trim() === '' ? 'vacío' : 'ilegible'}`;
+      const k = `${label}: ${(raw ?? '').trim() === '' ? 'empty' : 'unreadable'}`;
       nulls[k] = (nulls[k] ?? 0) + 1;
     }
   };
@@ -88,9 +88,9 @@ export function toRecords(bookings: RawBooking[], shop: RawShop[], classes: RawC
   for (const r of bookings) {
     const email = normEmail(r.email), phone = normPhone(r.phone), name = normName(r.player_name);
     const city = normName(r.city), when = parseDateTime(r.booked_at), amount = parseAmount(r.price_eur);
-    track('reservas.email', r.email, email); track('reservas.teléfono', r.phone, phone);
-    track('reservas.nombre', r.player_name, name); track('reservas.fecha', r.booked_at, when);
-    track('reservas.importe', r.price_eur, amount);
+    track('bookings.email', r.email, email); track('bookings.phone', r.phone, phone);
+    track('bookings.name', r.player_name, name); track('bookings.date', r.booked_at, when);
+    track('bookings.amount', r.price_eur, amount);
     const { src_row_id: _drop, ...rest } = r;
     recs.push({
       key: `bookings:${r.src_row_id}`, source: 'bookings', id: r.src_row_id, email, phone, name,
@@ -100,8 +100,8 @@ export function toRecords(bookings: RawBooking[], shop: RawShop[], classes: RawC
   }
   for (const r of shop) {
     const email = normEmail(r.customer_email), when = parseDateTime(r.sold_at), amount = parseAmount(r.amount_eur);
-    track('tienda.email', r.customer_email, email); track('tienda.fecha', r.sold_at, when);
-    track('tienda.importe', r.amount_eur, amount);
+    track('shop.email', r.customer_email, email); track('shop.date', r.sold_at, when);
+    track('shop.amount', r.amount_eur, amount);
     const { src_row_id: _drop, ...rest } = r;
     recs.push({
       key: `shop:${r.src_row_id}`, source: 'shop', id: r.src_row_id, email, phone: null, name: null, rawName: null,
@@ -111,8 +111,8 @@ export function toRecords(bookings: RawBooking[], shop: RawShop[], classes: RawC
   for (const r of classes) {
     const phone = normPhone(r.mobile), name = normName(r.full_name), city = normName(r.city);
     const when = parseDateTime(r.signed_up_on), amount = parseAmount(r.amount_eur);
-    track('clases.teléfono', r.mobile, phone); track('clases.nombre', r.full_name, name);
-    track('clases.fecha', r.signed_up_on, when); track('clases.importe', r.amount_eur, amount);
+    track('classes.phone', r.mobile, phone); track('classes.name', r.full_name, name);
+    track('classes.date', r.signed_up_on, when); track('classes.amount', r.amount_eur, amount);
     const { src_row_id: _drop, ...rest } = r;
     recs.push({
       key: `classes:${r.src_row_id}`, source: 'classes', id: r.src_row_id, email: null, phone, name,

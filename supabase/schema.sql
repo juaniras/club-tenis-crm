@@ -1,6 +1,14 @@
--- Club de tenis CRM · esquema de base de datos (Postgres / Supabase)
--- Datos 100 % inventados. Ver docs/data-model.md para el razonamiento.
--- Se puede ejecutar varias veces: borra y recrea las tablas.
+-- Club de Tenis CRM · database schema (Postgres / Supabase). All data is invented.
+-- See docs/data-model.md for the reasoning. It can be run several times: it drops and recreates the tables.
+--
+-- To rebuild the whole database from scratch, in this order:
+--   1. this file                                   (tables; includes what migration 002 adds)
+--   2. supabase/migrations/003_derived_attributes.sql   (view contact_overview: lifecycle + recency/frequency/value)
+--   3. supabase/migrations/005_data_quality.sql         (view data_quality: the six quality figures)
+--   4. npm run data:load      (raw CSVs -> source_* tables)
+--   5. npm run data:resolve   (identity resolution -> contact, links, interactions, review queue)
+--   6. node --env-file=.env.local scripts/seed-segments.mjs   (the two saved segments; see migration 004)
+-- Migrations 002 and 004 are kept as a history of how the database evolved.
 
 drop table if exists segment cascade;
 drop table if exists review_queue cascade;
@@ -22,8 +30,7 @@ create table contact (
   first_name        text,
   last_name         text,
   city              text,
-  lifecycle_stage   text not null default 'prospect'
-                    check (lifecycle_stage in ('prospect','customer','repeat','lapsed')),
+  -- (no lifecycle_stage column: the stage is DERIVED in the view contact_overview, migration 003)
   consent_marketing boolean not null default false,
   consent_source    text,
   consent_date      date,

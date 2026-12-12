@@ -17,6 +17,7 @@ const NAV = [
   { href: "/quality", label: "Data quality" },
   { href: "/activation", label: "Activation plan" },
   { href: "/identity", label: "Identity rule" },
+  { href: "/data-model", label: "Data model" },
 ];
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
