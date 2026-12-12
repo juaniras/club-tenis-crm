@@ -1,4 +1,6 @@
+import { Suspense } from "react";
 import Link from "next/link";
+import { PassList } from "../_components/passes";
 
 export const metadata = { title: "Data model · Club de Tenis CRM" };
 
@@ -130,7 +132,21 @@ export default function DataModelPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-stone-600">The identity rule itself, pass by pass, is on the <Link href="/identity" className="underline">Identity rule</Link> page.</p>
+      </section>
+
+      <section className="space-y-3">
+        <h2 className="text-xl font-semibold">The identity rule, with its counts</h2>
+        <p className="text-sm text-stone-700">
+          The CRM mints its own ID; email and phone are only matching keys. Rows are compared in passes, strongest evidence first,
+          and a row settled by an earlier pass is never reconsidered. Doubtful pairs are never merged: they wait for a person. The
+          full wording of each pass is on the <Link href="/identity" className="underline">Identity rule</Link> page.
+        </p>
+        <Suspense fallback={<p className="text-stone-500">Counting rows per pass…</p>}>
+          <PassList compact />
+        </Suspense>
+        <p className="text-sm text-stone-600">
+          Rows in <b>pass 5</b> matched nothing and became their own contact. They are not failures: they are the size of the identity problem.
+        </p>
       </section>
 
       <section className="space-y-2">
@@ -138,7 +154,8 @@ export default function DataModelPage() {
         <ul className="list-disc space-y-1 pl-5 text-sm text-stone-700">
           <li>Identity coverage is <b>95.1%</b>, not 100%: 1,014 correct pairs, 0 false merges, 52 missed pairs (people with no key in common, and look-alikes that go to review).</li>
           <li>No contact is inactive for 24 months in this data, so that quality figure is 0%.</li>
-          <li>The public site is read-only on purpose: anyone can look and try rules, nobody can change saved data.</li>
+          <li>The public site has no login, so editing is limited on purpose: anyone can define and save a segment rule (the two starter segments are protected), but nobody can change contacts or consent.</li>
+          <li>The <code>merged_into</code> trail for a &ldquo;dead&rdquo; ID exists and is honoured (an old ID redirects to the survivor), but it is empty today: the resolver runs in one batch, so IDs are minted after merging. A screen to resolve the review queue would be the first thing to create dead IDs.</li>
         </ul>
       </section>
     </div>

@@ -108,4 +108,5 @@ How values are normalised before comparing:
 - **No 24-month-inactive contacts exist** in this data (all invented interactions are recent), so that quality figure is 0%.
 - **`contact_id` stability.** Ids are assigned 1..n in a fixed order on each run, so they are stable between runs of the same data; they would shift if the source data changed.
 - **The database sequence does not advance** past the ids written by the resolver; a future insert path must account for that.
-- **The public site is read-only on purpose.** Anyone with the link can look and try rules, but cannot change saved data.
+- **The public site has no login, so editing is limited on purpose.** Anyone can define and save a segment rule (the two starter segments are protected, only the 10 most recent are kept) but nobody can change contacts or consent.
+- **`merged_into` is empty today.** The trail for a "dead" ID exists and the contact page honours it (an old ID redirects to the survivor), but the resolver runs in one batch, so IDs are minted after merging and none die. A screen that resolves the review queue would be the first thing to create dead IDs.

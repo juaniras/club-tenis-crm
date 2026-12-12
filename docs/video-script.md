@@ -15,7 +15,7 @@ Open these in browser tabs, in this order, and nothing else on screen (close ema
 | 3 | `/identity` | 1:00 |
 | 4 | `/contacts/104` (Clara Cano: one email shared by three family members) | 1:50 |
 | 5 | `/contacts/33` (Inés Díaz: the "possibly the same person" box) | 2:10 |
-| 6 | `/segments` | 2:40 |
+| 6 | `/quality`, and `/segments` for the 49 → 18 line | 2:15 |
 
 ## 2. The cheat card: the six passes
 
@@ -48,28 +48,24 @@ Patricia Torres, ID 18. Three rows, one from each system. At the bottom you can 
 rule that joined it."
 
 **1:00 · The rule** (tab 3) · *Las pasadas, de más a menos fiable*
-"The rule works in passes, from strongest evidence to weakest. A row settled by an earlier pass is never reconsidered.
-Pass zero: an exact duplicate row is folded onto the first copy. Pass one: same email, after cleaning it, so lower case and
-no plus-tag. Pass two: no email, same phone. Class sign-ups have no email, so this is how they join. Pass three: same
-phone but different emails. I merge them, but I flag them for a human to check. Pass four: same name and same city, but
-nothing else in common. I do not merge. It goes to a review queue. Pass five: nothing matches, so it is its own contact."
+"The rule works in passes, strongest evidence first, and a row settled earlier is never reconsidered. Zero: an exact
+duplicate is folded away. One: same email, after cleaning it. Two: no email, same phone; class sign-ups have no email, so
+this is how they join. Three: same phone, different emails. I merge, but flag it for a human. Four: same name and city and
+nothing else. I do not merge; it goes to a review queue. Five: nothing matches, so it is its own contact."
 
-**1:50 · Why it does not always merge** (tab 4, then 5) · *Un error al fusionar es peor que un duplicado*
-"The principle behind this: a wrong merge is worse than a duplicate. A duplicate only double-counts someone. A wrong merge
-gives one person's history, and their consent, to another. Here is a family: one email address, three different first
-names. Same email, but I do not merge them. And here is Inés Díaz in Alcobendas, twice: same name, same city, different
-phones. She could be one person or two. The CRM does not guess. It asks a human."
+**1:40 · What it refuses to merge, and why** (tab 4, then 5) · *Un error al fusionar es peor que un duplicado*
+"A wrong merge is worse than a duplicate. A duplicate only double-counts someone. A wrong merge gives one person's history,
+and their consent, to another. Here is a family: one email, three different first names. Same email, not merged. And
+Inés Díaz in Alcobendas, twice: same name, same city, different phones. One person or two? The CRM does not guess. It asks
+a human."
 
-**2:25 · Proof** (tab 5 stays, or tab 3) · *Está medido*
-"Because the data is generated, I know the true answer. There are 239 real people. The CRM produces 260 contacts, with zero
-false merges and 95 percent coverage. The 21 extra contacts are shown, not hidden."
+**2:15 · One number from the quality panel** (tab 7: `/quality`) · *Un número y qué hacer*
+"One number from the data quality panel: only 104 of 260 contacts, 40 percent, have agreed to marketing, so 60 percent are
+unreachable. The business should not write a better email. It should run a re-permission campaign, and ask for consent at
+the court booking form and the class sign-up. Consent is also why this win-back segment starts at 49 people and only 18
+can be emailed. That filter cannot be switched off."
 
-**2:40 · Consent has the last word** (tab 6) · *El consentimiento manda*
-"And whatever the rule finds, consent has the last word. This win-back segment starts at 49 people. After consent, email
-and shared addresses, 18 can actually be emailed. That filter cannot be switched off."
-
-**2:58 · Close** · "That is the rule: one ID, evidence in order, and when in doubt, ask."
-
+**2:50 · Close** · "One ID, evidence in order, and when in doubt, ask."
 ## 4. Numbers to keep in your head
 
 | What | Number |

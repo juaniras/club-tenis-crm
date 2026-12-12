@@ -5,6 +5,7 @@ import { audience, FIELDS, OPS, validate } from "@/lib/segments/engine";
 import { loadRows, loadSegment } from "@/lib/segments/load";
 import { day, fullName, money } from "@/lib/format";
 import { Funnel } from "../../_components/funnel";
+import { saveSegment } from "../actions";
 
 export default function SegmentPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ def?: string }> }) {
   return (
@@ -51,7 +52,19 @@ async function Detail({ params, searchParams }: { params: Promise<{ id: string }
             </div>
           </form>
           {(parseError || (!v.ok && v.error)) && <p className="mt-2 rounded bg-red-50 p-3 text-sm text-red-800">{parseError ?? (!v.ok && v.error)}</p>}
-          {tryDef && v.ok && <p className="mt-2 text-sm text-amber-800">This is a draft: it is not saved. The saved rule is unchanged.</p>}
+          {tryDef && v.ok && (
+            <div className="mt-3 rounded border border-amber-200 bg-amber-50 p-3 text-sm">
+              <p className="text-amber-900">This is a draft: it is not saved yet, and the saved rule above is unchanged.</p>
+              <form action={saveSegment} className="mt-2 flex flex-wrap items-end gap-2">
+                <input type="hidden" name="def" value={JSON.stringify(v.def)} />
+                <label className="flex flex-col gap-1">
+                  <span className="text-stone-600">Name for the new segment</span>
+                  <input name="name" required minLength={3} maxLength={60} className="w-72 rounded border border-stone-300 bg-white px-3 py-1.5" />
+                </label>
+                <button className="rounded bg-stone-900 px-4 py-1.5 text-white hover:bg-stone-700">Save as new segment</button>
+              </form>
+            </div>
+          )}
           <details className="mt-4 text-sm text-stone-600">
             <summary className="cursor-pointer">Fields and operators you can use</summary>
             <ul className="mt-2 space-y-1">

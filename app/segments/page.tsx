@@ -6,9 +6,10 @@ import { Funnel } from "../_components/funnel";
 
 export const metadata = { title: "Segments · Club de Tenis CRM" };
 
-export default function SegmentsPage() {
+export default function SegmentsPage({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
   return (
     <div>
+      <Suspense fallback={null}><ErrorNote searchParams={searchParams} /></Suspense>
       <h1 className="text-2xl font-semibold tracking-tight">Segments</h1>
       <p className="mt-1 max-w-3xl text-sm text-stone-600">
         A segment is a saved <b>rule</b>, not a list of people. The count is recomputed from the live data every time you open
@@ -19,6 +20,11 @@ export default function SegmentsPage() {
       </Suspense>
     </div>
   );
+}
+
+async function ErrorNote({ searchParams }: { searchParams: Promise<{ error?: string }> }) {
+  const { error } = await searchParams;
+  return error ? <p className="mb-4 rounded bg-red-50 p-3 text-sm text-red-800">Could not save the segment: {error}</p> : null;
 }
 
 async function List() {
@@ -46,7 +52,8 @@ async function List() {
         );
       })}
       <p className="text-sm text-stone-500">
-        Want to try your own rule? Open any segment and edit the JSON in the &ldquo;Try a rule&rdquo; box: the count updates without saving anything.
+        Want your own segment? Open any segment, edit the JSON in the &ldquo;Try a rule&rdquo; box and press Count. If the rule is valid you can
+        save it under a name. Only the rule is stored; the site keeps the 10 most recent segments you create.
       </p>
     </div>
   );

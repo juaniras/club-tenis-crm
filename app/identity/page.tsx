@@ -1,4 +1,6 @@
-import { METHOD_INFO, REVIEW_REASON } from "@/lib/identity/labels";
+import { Suspense } from "react";
+import { REVIEW_REASON } from "@/lib/identity/labels";
+import { PassList } from "../_components/passes";
 
 export const metadata = { title: "Identity rule · Club de Tenis CRM" };
 
@@ -28,19 +30,9 @@ export default function IdentityPage() {
       <section className="space-y-3">
         <h2 className="font-semibold">The passes, in order</h2>
         <p className="text-sm text-stone-600">A row matched by an earlier pass is not reconsidered by a later one. Running it twice gives the same result.</p>
-        <ol className="space-y-3">
-          {Object.entries(METHOD_INFO).map(([key, m]) => (
-            <li key={key} className="rounded-lg border border-stone-200 bg-white p-4">
-              <div className="flex flex-wrap items-baseline gap-2">
-                <span className="rounded bg-stone-900 px-2 py-0.5 text-xs font-medium text-white">Pass {m.pass}</span>
-                <span className="font-medium">{m.title}</span>
-                <span className="text-xs text-stone-500">{m.confidence} confidence · {m.merges ? "merges" : "does not merge"}</span>
-              </div>
-              <p className="mt-2 text-sm text-stone-700">{m.text}</p>
-              <code className="mt-2 inline-block text-xs text-stone-400">{key}</code>
-            </li>
-          ))}
-        </ol>
+        <Suspense fallback={<p className="text-stone-500">Counting rows per pass…</p>}>
+          <PassList />
+        </Suspense>
       </section>
 
       <section className="space-y-2">

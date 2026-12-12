@@ -9,7 +9,16 @@ A small CRM for a **fictional tennis club**, built to answer one question a mark
 
 ---
 
-## The problem it solves
+## Why this club needs a single source of truth
+
+A tennis club knows its members through three systems that never talk to each other: the court-booking site, the shop
+till and the class sign-up sheets. The same player is a different record in each one, with another email, a typo in the
+name, or only a phone number, so the club cannot say how many members it really has, who books courts but never takes a
+class, or who has gone quiet. Worse, it cannot say who agreed to be emailed, because only two of the three systems ever
+asked. Without one identifier per person, a consent record that follows that person, and the history of everything they
+did, every campaign is a guess and every opt-out is a risk.
+
+## The problem in numbers
 
 The club knows its members through three systems that do not talk to each other:
 
@@ -72,16 +81,57 @@ explanation. This is on purpose: the single most expensive mistake a CRM can mak
 
 ---
 
+## The model in one diagram
+
+```mermaid
+erDiagram
+    CONTACT ||--o{ INTERACTION : "did"
+    CONTACT ||--o{ CONTACT_SOURCE_LINK : "was resolved from"
+    CONTACT ||--o{ REVIEW_QUEUE : "might be the same as"
+    SOURCE_BOOKINGS ||--o| CONTACT_SOURCE_LINK : "one row, at most one link"
+    SOURCE_SHOP ||--o| CONTACT_SOURCE_LINK : "one row, at most one link"
+    SOURCE_CLASSES ||--o| CONTACT_SOURCE_LINK : "one row, at most one link"
+    CONTACT {
+        bigint contact_id PK "minted by the CRM"
+        text email_norm "attribute, not a key"
+        text phone_norm "attribute, not a key"
+        bool consent_marketing
+        bigint merged_into "trail of a dead id"
+    }
+    SEGMENT {
+        bigint segment_id PK
+        jsonb criteria "a rule, never people"
+    }
+```
+
+Lifecycle, recency, frequency, value and the quality figures are **SQL views** over these tables, so nothing derived can go stale.
+`SEGMENT` stands alone: it is a rule evaluated against everyone.
+
 ## How it decides "same person"
 
-Rows from different systems are compared in passes (0 to 5), from strongest evidence to weakest. A row settled by an earlier pass is never reconsidered.
+The CRM mints the ID; email and phone are only matching keys. Rows are compared in passes, strongest evidence first, and
+a row settled by an earlier pass is never reconsidered:
 
-- **Pass 0:** exact duplicate row → folded onto the first copy.
-- **Pass 1:** same email (cleaned) → same person, unless the first names clearly differ (a parent booking for a child).
-- **Pass 2:** no email, same phone → same person.
-- **Pass 3:** same phone but different emails → same person, **flagged for a human to check**.
-- **Pass 4:** same name and city but nothing else in common → **not merged**; sent to a review queue.
-- **Pass 5:** nothing matches → a person of their own.
+1. **Same email** (cleaned) → same person, unless the first names clearly differ (a parent booking for a child).
+2. **No email, same phone** → same person.
+3. **Same phone, different emails** → same person, but **flagged for a human to check**.
+4. **Same name and city, nothing else in common** → **not merged**: it goes to a review queue.
+5. **Nothing matches** → a person of their own. Those are not failures: they are the size of the problem.
+
+(Pass 0, before these, folds exact duplicate rows onto the first copy.)
+
+**Of 670 source rows**, the counts per pass are:
+
+| Pass | Rows | |
+|---|---|---|
+| 0 · exact duplicate folded | 15 | 2.2% |
+| 1 · same email | 432 | 64.5% |
+| 2 · no email, same phone | 98 | 14.6% |
+| 3 · same phone, different emails (merged, flagged) | 12 | 1.8% |
+| 4 · queued for review, **not merged** | 22 | 3.3% |
+| 5 · nothing matched: own contact | 91 | 13.6% |
+
+These counts are also shown live on the [Identity rule](https://club-tenis-crm.vercel.app/identity) page.
 
 The principle: **a wrong merge is worse than a duplicate.** A duplicate only double-counts someone. A wrong merge sends one
 person's history and consent to another. When the evidence is thin, the CRM does not guess.
@@ -125,10 +175,22 @@ worth more than any message.
 ## What it does not do
 
 - It does not send email. It produces a minimal CSV (`email, first_name, contact_id`, one row per address) for a sending tool.
-- The public site is **read-only**. You can look and test rules; you cannot change saved data.
+- The public site has no login, so what you can change is deliberately small: you can define and save a segment (only the
+  validated rule is stored, the two starter segments are protected, and only the 10 most recent are kept). You cannot edit
+  contacts or consent.
 - The journey is specified and counted live, but it is far too small to prove an effect (you would need roughly 340 people
   per arm). The activation page says so.
 - It does not enforce a "no more than one email every 14 days" limit, because it does not record campaigns sent.
+
+---
+
+## What I would build next
+
+1. **A screen to resolve the review queue** (merge, or confirm "different people"), with the dead ID kept pointing at the
+   survivor. Today the 21 pairs are listed, not resolved.
+2. **Re-permission campaigns** for the 60% of contacts who are unreachable, which is the biggest lever in the data.
+3. **A record of campaigns sent**, so the journey can enforce a frequency cap and measure the control group for real.
+4. **Real history**: contacts older than 24 months, so the inactivity figure means something.
 
 ---
 

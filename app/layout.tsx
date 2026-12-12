@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <header className="border-b border-stone-200 bg-white">
           <div className="mx-auto flex max-w-6xl items-center gap-8 px-6 py-3">
-            <Link href="/contacts" className="font-semibold tracking-tight">
+            <Link href="/" className="font-semibold tracking-tight">
               Club de Tenis <span className="text-stone-400">CRM</span>
             </Link>
             <nav className="flex gap-5 text-sm text-stone-600">
