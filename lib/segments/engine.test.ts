@@ -5,7 +5,7 @@ import { audience, toCsv, validate, type Definition, type Row } from "./engine.t
 let n = 0;
 const row = (o: Partial<Row> = {}): Row => ({
   contact_id: ++n, first_name: "Ana", last_name: "Ruiz", email_norm: `p${n}@example.com`, city: "Madrid", playing_level: null,
-  lifecycle_stage: "lapsed", paid_count: 3, total_spend_eur: 90, interaction_count: 3, last_paid_at: "2025-01-10", last_interaction_at: "2025-01-10",
+  lifecycle_stage: "lapsed", paid_count: 3, total_spend_eur: 90, interaction_count: 3, first_paid_at: "2024-11-01", last_paid_at: "2025-01-10", last_interaction_at: "2025-01-10",
   consent_marketing: true, shared_email: false, ...o,
 });
 const def = (rules: Definition["rules"], match: Definition["match"] = "all"): Definition => ({ match, rules });

@@ -15,6 +15,7 @@ const NAV = [
   { href: "/contacts", label: "Contacts" },
   { href: "/segments", label: "Segments" },
   { href: "/quality", label: "Data quality" },
+  { href: "/activation", label: "Activation plan" },
   { href: "/identity", label: "Identity rule" },
 ];
 

@@ -16,6 +16,7 @@ export type Row = {
   paid_count: number;
   total_spend_eur: number;
   interaction_count: number;
+  first_paid_at: string | null;
   last_paid_at: string | null;
   last_interaction_at: string | null;
   consent_marketing: boolean;
@@ -32,6 +33,7 @@ export const FIELDS: Record<string, { kind: FieldKind; label: string; help: stri
   paid_count: { kind: "number", label: "Number of payments", help: "Interactions with an amount above zero" },
   total_spend_eur: { kind: "number", label: "Total spend (€)", help: "Sum of all payments" },
   interaction_count: { kind: "number", label: "Number of interactions", help: "Bookings, purchases and class sign-ups" },
+  days_since_first_payment: { kind: "number", label: "Days since first payment", help: "Counted from the reference date, 2026-12-10" },
   days_since_last_payment: { kind: "number", label: "Days since last payment", help: "Counted from the reference date, 2026-12-10" },
   days_since_last_interaction: { kind: "number", label: "Days since last interaction", help: "Any interaction, paid or free" },
   city: { kind: "text", label: "City", help: "Most common city on record" },
@@ -73,6 +75,7 @@ export function validate(def: unknown): { ok: true; def: Definition } | { ok: fa
 const daysBetween = (t: string | null) => (t ? Math.floor((Date.parse(AS_OF) - Date.parse(t.slice(0, 10))) / 86400000) : null);
 
 function valueOf(row: Row, field: string): string | number | null {
+  if (field === "days_since_first_payment") return daysBetween(row.first_paid_at);
   if (field === "days_since_last_payment") return daysBetween(row.last_paid_at);
   if (field === "days_since_last_interaction") return daysBetween(row.last_interaction_at);
   const v = (row as Record<string, unknown>)[field];
