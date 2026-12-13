@@ -38,8 +38,8 @@ Two ideas that hold it all together:
 
 **0:00 · The problem** (tab 1) · *El problema*
 "A tennis club knows its members through three systems: court bookings, the shop and class sign-ups. The same person can
-be in all three, and none of them shares an ID. This is the CRM I built, and I am going to explain the rule that decides
-who is the same person."
+be in all three, and none of them shares an ID. This is the CRM I built with an AI assistant, and I am going to explain the
+decisions behind it, starting with the rule that decides who is the same person."
 
 **0:20 · The principle** (tab 2) · *El CRM crea su propio ID*
 "First principle: the CRM mints its own ID. Email is only an attribute, because people change it, share it or leave it
@@ -59,7 +59,7 @@ and their consent, to another. Here is a family: one email, three different firs
 Inés Díaz in Alcobendas, twice: same name, same city, different phones. One person or two? The CRM does not guess. It asks
 a human."
 
-**2:15 · One number from the quality panel** (tab 7: `/quality`) · *Un número y qué hacer*
+**2:15 · One number from the quality panel** (tab 6: `/quality`) · *Un número y qué hacer*
 "One number from the data quality panel: only 104 of 260 contacts, 40 percent, have agreed to marketing, so 60 percent are
 unreachable. The business should not write a better email. It should run a re-permission campaign, and ask for consent at
 the court booking form and the class sign-up. Consent is also why this win-back segment starts at 49 people and only 18
