@@ -1,8 +1,5 @@
 # AI log
 
-> **DRAFT.** The facts below come from the real working sessions. Every `[JUAN: ...]` marker is something only the
-> student can write (what was asked in their own words, what they noticed, what they learned). Remove this box when done.
-
 ## 1. How AI was used
 
 - **Tool:** Claude Code (Claude desktop app), one long working conversation, from the brief to the deployed site.
@@ -26,7 +23,11 @@ The prompts were mostly short approvals of proposals the AI laid out in plain la
 | "English" for the app and documents | Everything the grader reads is in English. |
 | "Yes, start" for segments, data quality, the journey, the model page | The remaining screens, in that order. |
 
-`[JUAN: add 2 or 3 prompts in your own words that you remember, especially any where you pushed back or asked "why".]`
+The ideas that were mine: the business (the AI's example was a padel club and I asked for a tennis club instead), the
+decision to build a full CRM around it, and each yes or no on the proposals above. The AI set out the steps and wrote the
+format and the code. I did not know the subject at the start, so several of my messages were questions rather than
+instructions: what each screen was for, what this AI log is for, and whether the project was ready to hand in. I also
+asked for the whole thing to be explained to me in plain language and with screenshots before recording the video.
 
 ## 3. What the AI got wrong, with confidence, and how it was caught
 
@@ -56,9 +57,8 @@ Each of these was stated or built as if it were fine.
 
 ## 5. What I fixed or decided by hand
 
-`[JUAN: this section must be true and yours. Suggestions of things you can really do and then write about:]`
+I did not edit the code by hand. My own contribution was the decisions below and the steps on my accounts.
 
-- `[JUAN: read pass 3 in lib/identity/resolve.ts (same phone, different emails) and explain in two sentences why it merges but flags. Write what you think of that choice.]`
 - The shared-email exclusion from audiences (see below) was the AI's proposal. I kept it.
 - Decisions that were mine, because the AI asked and I answered: tennis club as the business; name-compatibility rule; the 180-day lifecycle threshold; English as the language.
 - Steps done by me on my own accounts: GitHub login, creating the Supabase and Vercel projects, running the SQL, setting the two environment variables, deleting the old secret key.
@@ -66,11 +66,11 @@ Each of these was stated or built as if it were fine.
 **A decision I confirmed.** Contacts who share an email address (families) are excluded from every audience, because we
 cannot tell which family member consented. The AI proposed this; it removes 1 person from each of the two saved segments.
 The alternative was to include them once per address. I decided to keep the exclusion: with a shared address, a "yes"
-from one person must not be treated as a "yes" from the others. `[JUAN: if this is not your reason, rewrite it in your own words.]`
-
+from one person must not be treated as a "yes" from the others.
 ## 6. What I learned
 
-`[JUAN: write 3 to 5 sentences in your own voice. Some honest points you could build on, but only if they are true for you:]`
+I started this project without knowing what a CRM was for. By the end I can explain the identity rule and the consent
+filter without looking at the code. What I took from it:
 
 - Passing tests did not mean the identity rule was good. The ground truth found a 16-point coverage gap that every test had missed.
 - "A wrong merge is worse than a duplicate" is a business rule, not a technical one, and it drives the whole design.
