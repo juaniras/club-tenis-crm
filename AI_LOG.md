@@ -59,13 +59,14 @@ Each of these was stated or built as if it were fine.
 `[JUAN: this section must be true and yours. Suggestions of things you can really do and then write about:]`
 
 - `[JUAN: read pass 3 in lib/identity/resolve.ts (same phone, different emails) and explain in two sentences why it merges but flags. Write what you think of that choice.]`
-- `[JUAN: the shared-email exclusion from audiences (see below) was the AI's proposal. Say whether you keep it, and why.]`
+- The shared-email exclusion from audiences (see below) was the AI's proposal. I kept it.
 - Decisions that were mine, because the AI asked and I answered: tennis club as the business; name-compatibility rule; the 180-day lifecycle threshold; English as the language.
 - Steps done by me on my own accounts: GitHub login, creating the Supabase and Vercel projects, running the SQL, setting the two environment variables, deleting the old secret key.
 
-**An open decision.** Contacts who share an email address (families) are excluded from every audience, because we cannot
-tell which family member consented. The AI proposed this; it removes 1 person from each of the two saved segments. The
-alternative is to include them once per address. `[JUAN: confirm or change.]`
+**A decision I confirmed.** Contacts who share an email address (families) are excluded from every audience, because we
+cannot tell which family member consented. The AI proposed this; it removes 1 person from each of the two saved segments.
+The alternative was to include them once per address. I decided to keep the exclusion: with a shared address, a "yes"
+from one person must not be treated as a "yes" from the others. `[JUAN: if this is not your reason, rewrite it in your own words.]`
 
 ## 6. What I learned
 
